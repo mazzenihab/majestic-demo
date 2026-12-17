@@ -1,0 +1,2391 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="معاينة تجريبية لموقع مغسلة ماجستيك في الشيخ زايد — نموذج من تصميم مازن إيهاب." />
+  <title>ماجستيك | غسيل وتلميع السيارات — الشيخ زايد</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #F6F4EF;
+      --card-cream: #FFFFFF;
+      --dark-brown: #0C0F12;
+      --mustard-yellow: #C0964F;
+      --crimson-red: #0C0F12;
+      --border-dark: #0C0F12;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-cream);
+      color: var(--dark-brown);
+      font-family: 'Cairo', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .thick-card {
+      background-color: var(--card-cream);
+      border: 3px solid var(--dark-brown);
+      border-radius: 20px;
+      box-shadow: 0 5px 0 var(--dark-brown);
+    }
+
+    .thick-box {
+      background-color: #FFFFFF;
+      border: 2.5px solid var(--dark-brown);
+      border-radius: 16px;
+    }
+
+    .btn-yellow {
+      background-color: var(--mustard-yellow);
+      color: var(--dark-brown);
+      border: 2.5px solid var(--dark-brown);
+      border-radius: 14px;
+      font-weight: 800;
+      box-shadow: 0 3px 0 var(--dark-brown);
+      transition: transform 0.1s ease;
+    }
+
+    .btn-yellow:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 var(--dark-brown);
+    }
+
+    .btn-red {
+      background-color: var(--crimson-red);
+      color: #FFFFFF;
+      border: 2.5px solid var(--dark-brown);
+      border-radius: 14px;
+      font-weight: 800;
+      box-shadow: 0 3px 0 var(--dark-brown);
+      transition: transform 0.1s ease;
+    }
+
+    .btn-red:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 var(--dark-brown);
+    }
+
+    .btn-dark-pill {
+      background-color: var(--dark-brown);
+      color: #F6F4EF;
+      border: 2.5px solid var(--dark-brown);
+      border-radius: 14px;
+      font-weight: 800;
+    }
+
+    .btn-dark-pill.active {
+      background-color: var(--mustard-yellow);
+      color: var(--dark-brown);
+      box-shadow: 0 3px 0 var(--dark-brown);
+    }
+
+    .input-retro {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      display: block;
+      background-color: #FFFFFF;
+      border: 2.5px solid var(--dark-brown);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--dark-brown);
+      outline: none;
+    }
+
+    input[type="date"].input-retro {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .input-retro {
+        font-size: 14px;
+      }
+    }
+
+    .input-retro:focus {
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(255, 196, 0, 0.45);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* ===== premium skin (demo restyle) ===== */
+    :root {
+      --ink: #0C0F12;
+      --paper: #F6F4EF;
+      --card: #FFFFFF;
+      --accent: #C0964F;
+      --line: #E6E0D5;
+      --muted: #6E675C;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .thick-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 1px 2px rgba(12, 15, 18, .04), 0 30px 60px -48px rgba(12, 15, 18, .5);
+    }
+
+    .thick-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .btn-yellow,
+    .btn-red,
+    .btn-dark-pill {
+      border: 0;
+      border-radius: 999px;
+      box-shadow: none;
+      font-weight: 800;
+      letter-spacing: 0;
+      transition: transform .22s cubic-bezier(.2, .7, .3, 1), box-shadow .22s ease, background-color .22s ease;
+    }
+
+    .btn-yellow { background: var(--accent); color: #171104; }
+    .btn-yellow:hover { background: #CDA65F; transform: translateY(-1px); box-shadow: 0 12px 26px -14px rgba(192, 150, 79, .95); }
+    .btn-yellow:active { transform: translateY(0); box-shadow: none; }
+
+    .btn-red { background: var(--ink); color: #F6F4EF; }
+    .btn-red:hover { background: #1B2129; transform: translateY(-1px); }
+    .btn-red:active { transform: translateY(0); }
+
+    .btn-dark-pill { background: #EFEAE0; color: var(--ink); border: 1px solid var(--line); }
+    .btn-dark-pill:hover { background: #E7E1D4; }
+    .btn-dark-pill.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    .input-retro {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--ink);
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+
+    .input-retro:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(192, 150, 79, .16); background: #fff; }
+    .input-retro::placeholder { color: #A79F91; font-weight: 600; }
+
+    .hero-panel {
+      background: var(--ink);
+      color: #F6F4EF;
+      border-radius: 32px;
+      padding: clamp(24px, 5vw, 64px);
+      box-shadow: 0 50px 90px -70px rgba(12, 15, 18, .95);
+    }
+
+    .hero-title {
+      font-size: clamp(1.9rem, 4.6vw, 3.5rem);
+      line-height: 1.2;
+      font-weight: 900;
+      color: #fff;
+      max-width: 22ch;
+    }
+
+    .hero-sub {
+      font-size: clamp(.95rem, 1.4vw, 1.08rem);
+      line-height: 1.9;
+      font-weight: 600;
+      color: rgba(246, 244, 239, .72);
+      max-width: 58ch;
+      margin-top: 18px;
+    }
+
+    .chip-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .14);
+      color: #F6F4EF;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .chip-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #171104;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, .22);
+      color: #F6F4EF;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: background-color .2s ease, border-color .2s ease;
+    }
+
+    .btn-ghost:hover { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .35); }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    #view-wash h2,
+    #view-store h2 { font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.32; }
+
+    #view-gateway { padding-top: clamp(16px, 2.4vw, 28px); }
+
+    #view-gateway button.thick-card svg {
+      width: 46px;
+      height: 46px;
+      padding: 10px;
+      border-radius: 16px;
+      background: var(--paper);
+      flex: none;
+    }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .hero-panel { animation: riseIn .7s cubic-bezier(.2, .7, .3, 1) both; }
+
+    .hero-panel .chip-glass,
+    .hero-panel .chip-gold { animation: riseIn .7s cubic-bezier(.2, .7, .3, 1) both; }
+
+    .hero-panel .btn-yellow,
+    .hero-panel .btn-ghost { animation: riseIn .8s cubic-bezier(.2, .7, .3, 1) both; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-panel, .hero-panel * { animation: none !important; }
+    }
+
+    @media (max-width: 640px) {
+      .hero-panel { border-radius: 22px; }
+      .thick-card { border-radius: 20px; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- DEMO NOTICE — take this block out on the client's real site -->
+  <div class="w-full bg-[#0C0F12] text-[#F6F4EF] border-b border-white/10 px-3 py-2">
+    <p class="max-w-6xl mx-auto text-center text-[11px] sm:text-xs font-black leading-relaxed">
+      <span class="text-[#C0964F]">معاينة تجريبية</span> — ده نموذج موقع عامله
+      <span class="text-[#C0964F]">مازن إيهاب</span> لمغسلة ماجستيك، مش الموقع الرسمي للمغسلة.
+      الصور والأسعار والبيانات نماذج مبدئية، ورقم الواتساب رقم تجريبي.
+    </p>
+  </div>
+
+
+  <!-- COMPACT DARK HEADER (#0C0F12) -->
+  <header class="sticky top-0 z-40 bg-[#0C0F12] text-[#F6F4EF] border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <button type="button" onclick="navigateTo('gateway')" class="flex items-center gap-2 text-right">
+        <div class="w-10 h-10 rounded-xl bg-[#1B2027] border border-[#C0964F]/40 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 64 64" class="w-7 h-7" aria-hidden="true">
+            <path d="M32 7 C24 18 20 23 20 28 C20 34.6 25.4 40 32 40 C38.6 40 44 34.6 44 28 C44 23 40 18 32 7 Z" fill="#C0964F" />
+            <path d="M12 48 Q15 39 24 38 L30 31 Q35 30 39 31 L44 38 Q52 39 54 48 Z" fill="#F6F4EF" stroke="#C0964F" stroke-width="2" />
+            <circle cx="21" cy="49" r="5" fill="#0C0F12" stroke="#C0964F" stroke-width="2" />
+            <circle cx="44" cy="49" r="5" fill="#0C0F12" stroke="#C0964F" stroke-width="2" />
+          </svg>
+        </div>
+        <div>
+          <div id="header-brand-title" class="text-base sm:text-xl font-black leading-tight text-[#F6F4EF]">ماجستيك</div>
+        </div>
+      </button>
+
+      <nav class="hidden md:flex items-center gap-2">
+        <button type="button" id="nav-btn-gateway" onclick="navigateTo('gateway')" class="px-3.5 py-1.5 rounded-xl bg-[#C0964F] text-[#0C0F12] font-black text-xs" data-i18n="navGateway">
+          البوابة الرئيسية
+        </button>
+        <button type="button" id="nav-btn-wash" onclick="navigateTo('wash')" class="px-3.5 py-1.5 rounded-xl bg-[#F6F4EF]/10 text-[#F6F4EF] hover:bg-[#C0964F] hover:text-[#0C0F12] font-black text-xs" data-i18n="navWash">
+          حجز غسيل سيارة
+        </button>
+        <button type="button" id="nav-btn-store" onclick="navigateTo('store')" class="px-3.5 py-1.5 rounded-xl bg-[#F6F4EF]/10 text-[#F6F4EF] hover:bg-[#C0964F] hover:text-[#0C0F12] font-black text-xs" data-i18n="navStore">
+          متجر العناية
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button type="button" id="lang-switch-btn" onclick="toggleLanguage()" class="px-2.5 sm:px-3 py-2 rounded-xl bg-[#F6F4EF] text-[#0C0F12] font-black text-xs sm:text-sm border border-[#C0964F]/40 min-h-[40px]">
+          EN
+        </button>
+
+        <button type="button" onclick="openCartDrawer()" class="relative px-2.5 sm:px-3 py-2 rounded-xl bg-[#C0964F] text-[#0C0F12] font-black text-xs sm:text-sm flex items-center gap-1.5 border border-white/15 min-h-[40px]">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+          <span class="hidden sm:inline" data-i18n="cartBtn">السلة</span>
+          <span id="header-cart-count" class="px-1.5 py-0.5 rounded-lg bg-[#0C0F12] text-white text-xs font-black">0</span>
+        </button>
+
+        <button type="button" onclick="openMyOrdersModal()" class="px-2.5 sm:px-3 py-2 rounded-xl bg-white/10 text-[#F6F4EF] font-extrabold text-xs sm:text-sm border border-white/15 min-h-[40px]" data-i18n="myOrdersBtn">
+          طلباتي
+        </button>
+
+        <button type="button" onclick="toggleMenuDrawer()" aria-label="القائمة" class="p-2 rounded-xl bg-[#C0964F] text-[#0C0F12] font-black border border-white/15 min-h-[40px] min-w-[40px] flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 0: FIRST LANDING GATEWAY -->
+  <section id="view-gateway" class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-5 sm:space-y-6">
+    <div class="space-y-5 sm:space-y-6">
+      <section class="hero-panel">
+        <div class="flex flex-wrap items-center gap-2 mb-6">
+          <span class="chip-glass" data-i18n="suezBadge">الشيخ زايد — مول السرايا</span>
+          <span class="chip-gold">★ 4.6 · 146 تقييم على جوجل</span>
+          <span class="chip-glass" data-i18n="loyaltyBadge">5 غسلات + 1 مجاناً</span>
+        </div>
+        <h1 class="hero-title" data-i18n="gatewayHeadline">عربيتك تستاهل <span class="text-[#C0964F]">ماجستيك</span> اختار خدمتك الآن</h1>
+        <p class="hero-sub" data-i18n="gatewaySubtext">احجز ميعادك في مغسلة ماجستيك جوه مول السرايا في الشيخ زايد، أو اطلب منتجات العناية توصلك لحد البيت خلال 24 ساعة.</p>
+        <div class="flex flex-wrap items-center gap-3 mt-8">
+          <button type="button" onclick="navigateTo('wash')" class="btn-yellow px-7 py-4 text-sm sm:text-base w-full sm:w-auto">احجز ميعادك دلوقتي</button>
+          <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn-ghost px-7 py-4 text-sm sm:text-base w-full sm:w-auto">كلمنا على واتساب</a>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <button type="button" onclick="navigateTo('wash')" class="thick-card p-5 sm:p-6 bg-white hover:bg-[#FBF9F4] text-start flex flex-col justify-between space-y-4 transition-colors">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-xl bg-[#0C0F12] text-white border border-[#E6E0D5] text-xs font-black" data-i18n="washCardTag">
+                الشيخ زايد • مول السرايا
+              </span>
+              <svg class="w-8 h-8 text-[#C0964F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5V13l1.8-3.6A2 2 0 0 1 7.6 8.3h8.8a2 2 0 0 1 1.8 1.1L20 13v3.5"/><circle cx="7.6" cy="17" r="1.6"/><circle cx="16.4" cy="17" r="1.6"/><path d="M3.5 13h17"/></svg>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-black text-[#0C0F12]" data-i18n="washCardTitle">
+              1. حجز غسيل سيارة
+            </h2>
+            <p class="text-xs sm:text-sm font-bold text-[#0C0F12]/80 leading-relaxed" data-i18n="washCardDesc">
+              باقات تبدأ من <span class="text-[#0C0F12] font-black">150 جنيه</span>: غسيل خارجي، تنظيف داخلي، تلميع وسيراميك — واختار الميعاد اللي يناسبك.
+            </p>
+          </div>
+          <div class="pt-1">
+            <span class="inline-block w-full text-center btn-yellow py-3.5 text-sm sm:text-base" data-i18n="washCardBtn">
+              احجز موعد غسيل الآن ←
+            </span>
+          </div>
+        </button>
+
+        <button type="button" onclick="navigateTo('store')" class="thick-card p-5 sm:p-6 bg-white hover:bg-[#FBF9F4] text-start flex flex-col justify-between space-y-4 transition-colors">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-xl bg-[#C0964F] text-[#0C0F12] border border-[#E6E0D5] text-xs font-black" data-i18n="storeCardTag">
+                منتجات العناية والتلميع
+              </span>
+              <svg class="w-8 h-8 text-[#C0964F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.8l1.5 3.9 3.9 1.5-3.9 1.5L11 14.6 9.5 10.7 5.6 9.2l3.9-1.5z"/><path d="M17.8 14.4l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-black text-[#0C0F12]" data-i18n="storeCardTitle">
+              2. متجر منتجات العناية
+            </h2>
+            <p class="text-xs sm:text-sm font-bold text-[#0C0F12]/80 leading-relaxed" data-i18n="storeCardDesc">
+              توصيل المنتجات خلال 24 ساعة — وإذا حجزت غسيلاً معها تصلك في نفس موعد الغسيل.
+            </p>
+          </div>
+          <div class="pt-1">
+            <span class="inline-block w-full text-center btn-red py-3.5 text-sm sm:text-base" data-i18n="storeCardBtn">
+              ادخل متجر المنتجات ←
+            </span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <div class="thick-card p-5 bg-[#FFFFFF] space-y-3">
+      <h3 class="text-lg font-black text-[#0C0F12]" data-i18n="suezCoverageTitle">تواصل واتساب</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn-yellow py-3 px-3 text-xs text-center">
+          واتساب المغسلة (رقم تجريبي)
+        </a>
+        <div class="thick-box p-3 bg-[#F6F4EF] text-[11px] font-bold text-[#0C0F12]/80 leading-relaxed">
+          الرقم ده فاضي في المعاينة. في النسخة النهائية بيتحط رقم المغسلة الحقيقي، وكل حجز بيوصلك عليه على واتساب.
+        </div>
+      </div>
+    </div>
+    <div class="thick-card p-5 bg-[#FFFFFF] space-y-3">
+      <h3 class="text-lg font-black text-[#0C0F12]">صور المغسلة</h3>
+      <p class="text-xs font-bold text-[#0C0F12]/70 leading-relaxed">
+        المساحات دي بتتحط فيها صور المغسلة الحقيقية: الفرع، والعربيات اللي بتتغسل، وقبل وبعد.
+        في المعاينة دي بنستخدم مكان فاضي بدل صورك.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="rounded-2xl border border-dashed border-[#0C0F12]/15 bg-[#F6F4EF] h-32 flex flex-col items-center justify-center gap-1 px-3 text-center">
+          <svg class="w-7 h-7 text-[#0C0F12]/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.4"/><path d="M20.5 16.2l-4.1-4.1a1.6 1.6 0 0 0-2.3 0L6 19.5"/></svg>
+          <span class="text-[11px] font-black text-[#0C0F12]/55">صورة الفرع جوه مول السرايا</span>
+        </div>
+        <div class="rounded-2xl border border-dashed border-[#0C0F12]/15 bg-[#F6F4EF] h-32 flex flex-col items-center justify-center gap-1 px-3 text-center">
+          <svg class="w-7 h-7 text-[#0C0F12]/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.4"/><path d="M20.5 16.2l-4.1-4.1a1.6 1.6 0 0 0-2.3 0L6 19.5"/></svg>
+          <span class="text-[11px] font-black text-[#0C0F12]/55">صورة شغل التلميع والسيراميك</span>
+        </div>
+        <div class="rounded-2xl border border-dashed border-[#0C0F12]/15 bg-[#F6F4EF] h-32 flex flex-col items-center justify-center gap-1 px-3 text-center">
+          <svg class="w-7 h-7 text-[#0C0F12]/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.4"/><path d="M20.5 16.2l-4.1-4.1a1.6 1.6 0 0 0-2.3 0L6 19.5"/></svg>
+          <span class="text-[11px] font-black text-[#0C0F12]/55">صورة قبل وبعد</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- VIEW 1: CAR WASH PACKAGES & RESERVATION FORM -->
+  <section id="view-wash" class="hidden flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-5 sm:space-y-6">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="eyebrow">الخدمات والأسعار</div>
+        <h2 class="text-xl sm:text-3xl font-black text-[#0C0F12]" data-i18n="washPageTitle">باقات غسيل السيارات وحجز المواعيد</h2>
+        <p class="text-xs sm:text-sm font-bold text-[#0C0F12]/75" data-i18n="washPageSub">
+          الشيخ زايد — مول السرايا • تبدأ من 150 جنيه
+        </p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="navigateTo('store')" class="btn-yellow px-4 py-2.5 text-xs" data-i18n="browseStoreBtn">
+          تصفح المتجر
+        </button>
+        <button type="button" onclick="navigateTo('gateway')" class="btn-dark-pill px-4 py-2.5 text-xs" data-i18n="backHomeBtn">
+          ← البوابة الرئيسية
+        </button>
+      </div>
+    </div>
+
+    <div class="thick-card p-4 bg-[#FFFFFF] flex flex-wrap items-center justify-between gap-3">
+      <span class="text-xs sm:text-sm font-black text-[#0C0F12]" data-i18n="carSizeLabel">اختر حجم السيارة:</span>
+      <div class="grid grid-cols-2 sm:flex items-center gap-2 w-full sm:w-auto">
+        <button type="button" id="wash-size-sedan" onclick="setWashCarSize('sedan')" class="btn-dark-pill active px-3 sm:px-4 py-2.5 text-xs sm:text-sm" data-i18n="sizeSedan">
+          سيدان / هاتشباك
+        </button>
+        <button type="button" id="wash-size-suv" onclick="setWashCarSize('suv')" class="btn-dark-pill px-3 sm:px-4 py-2.5 text-xs sm:text-sm" data-i18n="sizeSuv">
+          SUV / عربية عائلية
+        </button>
+      </div>
+    </div>
+
+    <div id="wash-packages-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+    <!-- Monthly Subscription Packages -->
+    <div class="space-y-4 pt-2">
+      <div class="border-r-2 border-[#C0964F] pr-3">
+        <h3 class="text-lg sm:text-2xl font-black text-[#0C0F12]" data-i18n="monthlySubTitle">باقات الاشتراك الشهرية</h3>
+        <p class="text-xs sm:text-sm font-bold text-[#0C0F12]/75" data-i18n="monthlySubSub">وفر أكثر مع اشتراك شهري ثابت لعربيتك في الشيخ زايد</p>
+      </div>
+      <div id="monthly-packages-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </div>
+
+    <form id="wash-reservation-form" onsubmit="submitWashReservation(event)" class="thick-card p-5 sm:p-7 bg-[#FFFFFF] space-y-5">
+      <div class="border-b border-[#E6E0D5] pb-3">
+        <h3 class="text-lg sm:text-2xl font-black text-[#0C0F12]" data-i18n="washFormTitle">بيانات حجز موعد الغسيل عبر واتساب</h3>
+        <p class="text-xs font-bold text-[#0C0F12]/75" data-i18n="washFormSub">املأ البيانات التالية لإرسال طلب الحجز عبر واتساب (وتُسلّم منتجات السلة المرفقة في نفس موعد الغسيل المختار).</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblFullName">الاسم بالكامل *</label>
+          <input type="text" id="wash-cust-name" required class="input-retro" placeholder="مثال: محمود حسن" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblPhone">رقم الهاتف / واتساب *</label>
+          <input type="tel" id="wash-cust-phone" required class="input-retro" placeholder="010xxxxxxxx" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblDistrict">منطقة الاستلام *</label>
+          <select id="wash-district" class="input-retro">
+            <option value="مول السرايا (هاجي بنفسي)">مول السرايا — هاجي بنفسي</option>
+            <option value="الشيخ زايد - الحي الأول">الشيخ زايد — الحي الأول</option>
+            <option value="الشيخ زايد - الحي الثاني">الشيخ زايد — الحي الثاني</option>
+            <option value="الشيخ زايد - زايد 1 و 2">الشيخ زايد — زايد 1 و 2</option>
+            <option value="الشيخ زايد - زايد 3 و 4 و 5">الشيخ زايد — زايد 3 و 4 و 5</option>
+            <option value="6 أكتوبر">6 أكتوبر</option>
+            <option value="منطقة تانية">منطقة تانية</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblSelectedPkg">الباقة المختارة *</label>
+          <select id="wash-package-select" onchange="updateWashBookingSummary()" class="input-retro"></select>
+        </div>
+
+        <div class="min-w-0">
+          <label class="block text-xs font-black mb-1" data-i18n="lblDate">التاريخ المناسب *</label>
+          <input type="date" id="wash-date" required class="input-retro" />
+        </div>
+
+        <div class="min-w-0">
+          <label class="block text-xs font-black mb-1" data-i18n="lblTime">الفترة الزمنية المفضلة *</label>
+          <select id="wash-time" class="input-retro">
+            <option value="10:00 ص - 1:00 ظ">10:00 ص - 1:00 ظ</option>
+            <option value="1:00 ظ - 4:00 ع">1:00 ظ - 4:00 ع</option>
+            <option value="4:00 ع - 7:00 م">4:00 ع - 7:00 م</option>
+            <option value="7:00 م - 10:30 م">7:00 م - 10:30 م</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="thick-box p-4 bg-[#F6F4EF] space-y-2.5">
+        <label class="block text-xs sm:text-sm font-black text-[#0C0F12]" data-i18n="lblWaterSource">
+          هتيجي بنفسك ولا نستلم العربية من عندك؟ *
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <label class="flex items-center gap-2.5 p-3.5 rounded-xl bg-white border border-[#E6E0D5] cursor-pointer text-xs sm:text-sm font-extrabold">
+            <input type="radio" name="wash-water-source" value="هاجي بنفسي للمغسلة" checked class="w-5 h-5 accent-[#0C0F12]" />
+            <span data-i18n="waterYes">هاجي بنفسي للمغسلة</span>
+          </label>
+          <label class="flex items-center gap-2.5 p-3.5 rounded-xl bg-white border border-[#E6E0D5] cursor-pointer text-xs sm:text-sm font-extrabold">
+            <input type="radio" name="wash-water-source" value="محتاج استلام وتوصيل (زايد وأكتوبر)" class="w-5 h-5 accent-[#0C0F12]" />
+            <span data-i18n="waterNo">محتاج استلام وتوصيل (زايد وأكتوبر)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblAddress">العنوان بالتفصيل (لو طالب استلام) *</label>
+          <input type="text" id="wash-address" required class="input-retro" placeholder="اسم الشارع، رقم العمارة، علامة مميزة" />
+        </div>
+        <div>
+          <label class="block text-xs font-black mb-1" data-i18n="lblCarNotes">موديل السيارة وملاحظات إضافية</label>
+          <input type="text" id="wash-notes" class="input-retro" placeholder="مثال: هيونداي إلنترا فضي..." />
+        </div>
+      </div>
+
+      <div class="thick-box p-4 bg-[#F6F4EF] flex flex-wrap items-center justify-between gap-3">
+        <div class="space-y-1 text-xs font-bold">
+          <div><span data-i18n="sumPkgPrefix">الباقة المختارة:</span> <span id="wash-sum-pkg" class="font-black text-[#0C0F12]">غسيل خارجي كامل</span></div>
+          <div id="wash-sum-cart-note" class="text-[#0C0F12] font-extrabold hidden"></div>
+        </div>
+        <div class="text-left sm:text-right">
+          <div class="text-xs font-extrabold text-[#0C0F12]/75" data-i18n="sumWashTotal">إجمالي الغسيل</div>
+          <div id="wash-sum-total" class="text-2xl sm:text-3xl font-black text-[#0C0F12]">150 جنيه</div>
+        </div>
+      </div>
+
+      <p class="text-[11px] font-bold text-[#0C0F12]/60 text-center leading-relaxed">
+        في المعاينة دي الحجز بيتبعت على رقم واتساب تجريبي — في النسخة النهائية بيتبعت على رقم المغسلة.
+      </p>
+
+      <button type="submit" class="w-full btn-yellow py-4 text-sm sm:text-base" data-i18n="confirmWashBtn">
+        تأكيد حجز الغسيل عبر واتساب
+      </button>
+    </form>
+  </section>
+
+  <!-- VIEW 2: CAR CARE STORE VIEW -->
+  <main id="view-store" class="hidden flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-5 space-y-5 sm:space-y-6">
+    <section class="thick-card p-5 sm:p-8 bg-[#FFFFFF]">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-center">
+        <div class="md:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0C0F12] text-white text-xs font-black border border-[#E6E0D5]">
+            <span>★</span>
+            <span data-i18n="storeHeroTag">عروض العناية بالسيارات</span>
+          </div>
+
+          <div class="thick-box p-4 bg-[#0C0F12] text-white">
+            <h1 class="text-2xl sm:text-4xl font-black leading-tight text-start tracking-normal" style="word-spacing: normal;" data-i18n="storeHeroTitle">
+              كل اللي <span class="text-[#C0964F]">عربيتك</span> محتاجاه في <span class="text-[#C0964F]">مكان واحد</span>
+            </h1>
+          </div>
+
+          <div class="thick-box p-3.5 sm:p-4 bg-[#F6F4EF] space-y-1.5">
+            <p class="text-sm sm:text-base font-bold text-[#0C0F12] leading-relaxed" data-i18n="storeHeroSub">
+              منتجات العناية والتنظيف والتلميع عشان تحافظ على عربيتك بأفضل حالة.
+            </p>
+            <p class="text-xs sm:text-sm font-extrabold text-[#0C0F12] leading-relaxed" data-i18n="deliveryPolicyNote">
+              توصيل منتجات المتجر خلال 24 ساعة — وإذا طلبت غسيل سيارة مع المنتجات يتم توصيل طلبك في نفس موعد الغسيل المختار.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2.5 pt-1">
+            <button type="button" onclick="document.getElementById('catalog-section').scrollIntoView({behavior:'smooth'})" class="btn-yellow px-6 py-3.5 text-sm sm:text-base" data-i18n="browseNowBtn">
+              تصفح المنتجات الآن ↓
+            </button>
+            <button type="button" onclick="navigateTo('wash')" class="btn-red px-4 py-3 text-xs sm:text-sm" data-i18n="bookWashFromStoreBtn">
+              حجز غسيل سيارة 🚗
+            </button>
+            <button type="button" onclick="navigateTo('admin')" class="px-4 py-3 rounded-xl border border-[#E6E0D5] bg-white text-xs sm:text-sm font-extrabold text-[#0C0F12] hover:bg-[#F6F4EF]" data-i18n="adminDashBtn">
+              لوحة إدارة المتجر
+            </button>
+          </div>
+        </div>
+
+        <div class="md:col-span-5">
+          <div class="thick-box p-4 bg-[#0C0F12] text-[#F6F4EF] flex flex-col items-center justify-center text-center space-y-3">
+            <svg viewBox="0 0 320 180" class="w-full max-w-[270px] h-auto" aria-hidden="true">
+              <rect x="10" y="10" width="300" height="160" rx="22" fill="#1B2027" stroke="#C0964F" stroke-width="4" />
+              <circle cx="62" cy="48" r="6" fill="#C0964F" />
+              <circle cx="255" cy="44" r="8" fill="#0C0F12" />
+              <path d="M235 35 L238 45 L248 48 L238 51 L235 61 L232 51 L222 48 L232 45 Z" fill="#C0964F" />
+              <path d="M48 118 Q54 88 94 84 L126 56 Q165 48 205 56 L236 84 Q274 88 278 118 Z" fill="#C0964F" stroke="#F6F4EF" stroke-width="3" />
+              <path d="M106 82 L130 62 Q165 56 198 62 L220 82 Z" fill="#0C0F12" />
+              <circle cx="96" cy="122" r="22" fill="#0C0F12" stroke="#F6F4EF" stroke-width="4" />
+              <circle cx="96" cy="122" r="9" fill="#0C0F12" />
+              <circle cx="226" cy="122" r="22" fill="#0C0F12" stroke="#F6F4EF" stroke-width="4" />
+              <circle cx="226" cy="122" r="9" fill="#0C0F12" />
+              <path d="M36 148 H284" stroke="#C0964F" stroke-width="4" stroke-linecap="round" />
+            </svg>
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <span class="px-3 py-1 rounded-lg bg-[#C0964F] text-[#0C0F12] text-xs font-black">عروض خاصة</span>
+              <span class="px-3 py-1 rounded-lg bg-[#0C0F12] text-white text-xs font-black">الأكثر مبيعاً</span>
+              <span class="px-3 py-1 rounded-lg bg-[#F6F4EF] text-[#0C0F12] text-xs font-black">باقات العناية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+      <button type="button" onclick="filterByPromo('عروض خاصة')" class="thick-box p-3 bg-[#FFFFFF] hover:bg-[#C0964F]/20 flex items-center justify-between gap-2 text-right">
+        <span class="text-xs sm:text-sm font-black text-[#0C0F12]">عروض خاصة</span>
+        <span class="px-2 py-0.5 rounded-lg bg-[#0C0F12] text-white text-[11px] font-black">خصم</span>
+      </button>
+      <button type="button" onclick="filterByPromo('الأكثر مبيعاً')" class="thick-box p-3 bg-[#FFFFFF] hover:bg-[#C0964F]/20 flex items-center justify-between gap-2 text-right">
+        <span class="text-xs sm:text-sm font-black text-[#0C0F12]">الأكثر مبيعاً</span>
+        <span class="px-2 py-0.5 rounded-lg bg-[#C0964F] text-[#0C0F12] text-[11px] font-black">★</span>
+      </button>
+      <button type="button" onclick="filterByPromo('منتجات جديدة')" class="thick-box p-3 bg-[#FFFFFF] hover:bg-[#C0964F]/20 flex items-center justify-between gap-2 text-right">
+        <span class="text-xs sm:text-sm font-black text-[#0C0F12]">منتجات جديدة</span>
+        <span class="px-2 py-0.5 rounded-lg bg-[#0C0F12] text-[#C0964F] text-[11px] font-black">جديد</span>
+      </button>
+      <button type="button" onclick="filterByPromo('باقات العناية بالسيارة')" class="thick-box p-3 bg-[#FFFFFF] hover:bg-[#C0964F]/20 flex items-center justify-between gap-2 text-right">
+        <span class="text-xs sm:text-sm font-black text-[#0C0F12]">باقات العناية</span>
+        <span class="px-2 py-0.5 rounded-lg bg-[#0C0F12] text-white text-[11px] font-black">باقة</span>
+      </button>
+    </section>
+
+    <section id="catalog-section" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h2 class="text-xl sm:text-2xl font-black text-[#0C0F12]">أقسام المتجر</h2>
+        <div class="w-full sm:w-72">
+          <input type="text" id="store-search-input" oninput="renderProductGrid()" placeholder="ابحث باسم المنتج..." class="input-retro" />
+        </div>
+      </div>
+
+      <div id="category-buttons-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 flex-nowrap sm:flex-wrap"></div>
+    </section>
+
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="text-sm font-extrabold text-[#0C0F12]">
+          عرض المنتجات (<span id="visible-products-count" class="text-[#0C0F12] font-black">0</span>)
+        </div>
+        <button type="button" id="clear-filter-btn" onclick="resetFilters()" class="hidden text-xs font-black text-[#0C0F12] underline">
+          إظهار كل المنتجات
+        </button>
+      </div>
+
+      <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6"></div>
+    </section>
+  </main>
+
+  <!-- ADMIN DASHBOARD VIEW -->
+  <section id="view-admin" class="hidden flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <div class="thick-card p-4 sm:p-6 bg-[#0C0F12] text-[#F6F4EF] flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="text-xs font-black text-[#C0964F]">لوحة تحكم المتجر (Admin Dashboard)</div>
+        <h2 class="text-xl sm:text-2xl font-black">إدارة المنتجات والأقسام والطلبات</h2>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="navigateTo('store')" class="btn-yellow px-4 py-2 text-xs sm:text-sm">
+          العودة للمتجر ←
+        </button>
+        <button type="button" onclick="logoutAdmin()" class="btn-red px-4 py-2 text-xs sm:text-sm">
+          تسجيل خروج
+        </button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-2">
+      <button type="button" id="admin-tab-products" onclick="switchAdminTab('products')" class="btn-dark-pill active px-4 py-2.5 text-xs sm:text-sm">
+        إدارة المنتجات
+      </button>
+      <button type="button" id="admin-tab-categories" onclick="switchAdminTab('categories')" class="btn-dark-pill px-4 py-2.5 text-xs sm:text-sm">
+        الأقسام والباقات
+      </button>
+      <button type="button" id="admin-tab-orders" onclick="switchAdminTab('orders')" class="btn-dark-pill px-4 py-2.5 text-xs sm:text-sm">
+        طلبات العملاء (<span id="admin-orders-badge">0</span>)
+      </button>
+      <button type="button" id="admin-tab-settings" onclick="switchAdminTab('settings')" class="btn-dark-pill px-4 py-2.5 text-xs sm:text-sm">
+        إعدادات المتجر والواتساب
+      </button>
+    </div>
+
+    <div id="admin-panel-products" class="space-y-6">
+      <form id="admin-product-form" onsubmit="saveProductFromAdmin(event)" class="thick-card p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between border-b border-[#E6E0D5] pb-3">
+          <h3 id="product-form-title" class="text-lg sm:text-xl font-black text-[#0C0F12]">+ إضافة منتج جديد للمتجر</h3>
+          <button type="button" id="cancel-edit-product-btn" onclick="resetProductForm()" class="hidden text-xs font-black text-[#0C0F12] underline">
+            إلغاء التعديل
+          </button>
+        </div>
+
+        <input type="hidden" id="prod-edit-id" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-black mb-1">اسم المنتج (بالعربية) *</label>
+            <input type="text" id="prod-name" required class="input-retro" placeholder="اكتب اسم المنتج هنا..." />
+          </div>
+
+          <div>
+            <label class="block text-xs font-black mb-1">القسم *</label>
+            <select id="prod-category" required class="input-retro"></select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-black mb-1">السعر الحالي (جنيه) *</label>
+            <input type="number" id="prod-price" min="0" step="0.01" required class="input-retro" placeholder="0" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-black mb-1">السعر السابق (اختياري للخصومات)</label>
+            <input type="number" id="prod-old-price" min="0" step="0.01" class="input-retro" placeholder="اتركه فارغاً إذا لا يوجد" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-black mb-1">الكمية المتوفرة / المخزون *</label>
+            <input type="number" id="prod-stock" min="0" required class="input-retro" value="10" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-black mb-1">شارة ترويجية (اختياري)</label>
+            <select id="prod-badge" class="input-retro">
+              <option value="">بدون شارة</option>
+              <option value="الأكثر مبيعاً">الأكثر مبيعاً</option>
+              <option value="عرض خاص">عرض خاص</option>
+              <option value="منتجات جديدة">منتجات جديدة</option>
+              <option value="باقات العناية بالسيارة">باقات العناية بالسيارة</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
+          <div>
+            <label class="block text-xs font-black mb-1">وصف قصير للمنتج *</label>
+            <textarea id="prod-desc" rows="3" required class="input-retro" placeholder="اكتب وصف مختصر وواضح للمنتج..."></textarea>
+          </div>
+
+          <div class="space-y-2">
+            <label class="block text-xs font-black">صورة المنتج (رفع من الجهاز أو رابط صورة)</label>
+            <input type="file" id="prod-image-file" accept="image/*" onchange="handleProductImageUpload(event)" class="input-retro text-xs" />
+            <input type="text" id="prod-image-url" oninput="previewProductImageUrl()" class="input-retro text-xs" placeholder="أو الصق رابط الصورة مباشرة هنا..." />
+            <div id="prod-image-preview-wrap" class="hidden flex items-center gap-3 p-2 thick-box bg-[#F6F4EF]">
+              <img id="prod-image-preview" src="" alt="معاينة الصورة" class="w-16 h-16 object-contain rounded-lg border border-[#0C0F12]" />
+              <button type="button" onclick="clearProductImage()" class="text-xs font-black text-[#0C0F12]">حذف الصورة</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <label class="flex items-center gap-2 cursor-pointer text-xs font-black">
+            <input type="checkbox" id="prod-featured" class="w-4 h-4 accent-[#0C0F12]" />
+            <span>تمييز المنتج كـ "منتج مميز" في أعلى المتجر</span>
+          </label>
+
+          <button type="submit" class="btn-yellow px-6 py-3 text-sm">
+            حفظ المنتج ونشره في المتجر
+          </button>
+        </div>
+      </form>
+
+      <div class="thick-card p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-lg font-black">المنتجات الحالية في قاعدة البيانات (<span id="admin-prod-count">0</span>)</h3>
+          <button type="button" id="remove-demos-btn" onclick="removeAllDemoPlaceholders()" class="hidden btn-red px-3 py-1.5 text-xs">
+            حذف كل النماذج التجريبية دفعة واحدة
+          </button>
+        </div>
+        <div id="admin-products-list" class="space-y-3"></div>
+      </div>
+    </div>
+
+    <div id="admin-panel-categories" class="hidden thick-card p-5 sm:p-6 space-y-4">
+      <h3 class="text-lg font-black">إدارة أقسام المتجر</h3>
+      <form onsubmit="addCategoryFromAdmin(event)" class="flex flex-col sm:flex-row gap-2">
+        <input type="text" id="new-category-name" required class="input-retro" placeholder="اسم القسم الجديد..." />
+        <button type="submit" class="btn-yellow px-5 py-2.5 text-sm shrink-0">+ إضافة قسم</button>
+      </form>
+      <div id="admin-categories-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 pt-2"></div>
+    </div>
+
+    <div id="admin-panel-orders" class="hidden thick-card p-5 sm:p-6 space-y-4">
+      <h3 class="text-lg font-black">سجل طلبات العملاء وحالات التنفيذ</h3>
+      <div id="admin-orders-list" class="space-y-3"></div>
+    </div>
+
+    <div id="admin-panel-settings" class="hidden thick-card p-5 sm:p-6 space-y-4">
+      <h3 class="text-lg font-black">إعدادات المتجر والواتساب ورمز الحماية</h3>
+      <form onsubmit="saveStoreSettings(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-black mb-1">رقم واتساب استقبال الطلبات</label>
+          <input type="text" id="cfg-whatsapp" required class="input-retro" placeholder="201025296216" />
+        </div>
+        <div>
+          <label class="block text-xs font-black mb-1">اسم المتجر في الهيدر</label>
+          <input type="text" id="cfg-store-name" required class="input-retro" />
+        </div>
+        <div>
+          <label class="block text-xs font-black mb-1">رابط إنستغرام (Instagram)</label>
+          <input type="url" id="cfg-ig" class="input-retro" placeholder="" />
+        </div>
+        <div>
+          <label class="block text-xs font-black mb-1">رابط تيك توك (TikTok)</label>
+          <input type="url" id="cfg-tt" class="input-retro" placeholder="" />
+        </div>
+        <div>
+          <label class="block text-xs font-black mb-1">رمز الدخول للوحة الإدارة (Admin PIN)</label>
+          <input type="text" id="cfg-pin" required class="input-retro" />
+        </div>
+        <div class="sm:col-span-2">
+          <button type="submit" class="btn-yellow px-6 py-3 text-sm">حفظ الإعدادات</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- COMPACT DARK FOOTER (#0C0F12) -->
+  <footer class="bg-[#0C0F12] text-[#F6F4EF] border-t border-white/10 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-[#1B2027] border border-[#C0964F]/40 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 64 64" class="w-6 h-6" aria-hidden="true">
+            <path d="M32 7 C24 18 20 23 20 28 C20 34.6 25.4 40 32 40 C38.6 40 44 34.6 44 28 C44 23 40 18 32 7 Z" fill="#C0964F" />
+            <path d="M12 48 Q15 39 24 38 L30 31 Q35 30 39 31 L44 38 Q52 39 54 48 Z" fill="#F6F4EF" stroke="#C0964F" stroke-width="2" />
+            <circle cx="21" cy="49" r="5" fill="#0C0F12" stroke="#C0964F" stroke-width="2" />
+            <circle cx="44" cy="49" r="5" fill="#0C0F12" stroke="#C0964F" stroke-width="2" />
+          </svg>
+        </div>
+        <span id="footer-brand-title" class="text-sm sm:text-base font-black text-[#F6F4EF]" data-i18n="footerBrand">ماجستيك</span>
+        <span class="text-xs text-[#F6F4EF]/60 hidden sm:inline">•</span>
+        <span class="text-xs font-bold text-[#F6F4EF]/75 hidden sm:inline" data-i18n="footerRights">جميع الحقوق محفوظة</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <a id="footer-wa-link" href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#C0964F] text-[#0C0F12] text-xs font-black">
+          WhatsApp
+        </a>
+        <span class="px-3.5 py-2 rounded-xl border-2 border-dashed border-[#F6F4EF]/40 text-[#F6F4EF]/60 text-xs font-black">
+          فيسبوك / إنستجرام — هيتضافوا هنا
+        </span>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-5 text-center border-t border-[#F6F4EF]/15 pt-3">
+      <p class="text-[11px] font-bold text-[#F6F4EF]/70 leading-relaxed">
+        الموقع ده معاينة من تصميم <span class="text-[#C0964F] font-black">مازن إيهاب</span> — مش الموقع الرسمي لمغسلة ماجستيك.
+        <a href="https://wa.me/201025296216" target="_blank" rel="noopener noreferrer" class="text-[#C0964F] underline">كلم مازن على واتساب</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER MENU DRAWER -->
+  <div id="menu-drawer" class="hidden fixed inset-0 z-50 bg-black/70 flex justify-start">
+    <div class="w-80 max-w-[85vw] bg-[#F6F4EF] text-[#0C0F12] h-full border-l-4 border-[#0C0F12] p-5 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex items-center justify-between border-b border-[#E6E0D5] pb-3">
+          <span class="text-lg font-black">قائمة ماجستيك</span>
+          <button type="button" onclick="toggleMenuDrawer()" class="px-2.5 py-1 rounded-lg bg-[#0C0F12] text-white font-black text-xs">✕</button>
+        </div>
+        <div class="flex flex-col gap-2">
+          <button type="button" onclick="navigateTo('gateway'); toggleMenuDrawer();" class="btn-yellow py-3 px-4 text-right text-sm">البوابة الرئيسية</button>
+          <button type="button" onclick="navigateTo('wash'); toggleMenuDrawer();" class="btn-yellow py-3 px-4 text-right text-sm">حجز غسيل سيارة</button>
+          <button type="button" onclick="navigateTo('store'); toggleMenuDrawer();" class="btn-yellow py-3 px-4 text-right text-sm">متجر منتجات العناية</button>
+          <button type="button" onclick="openCartDrawer(); toggleMenuDrawer();" class="btn-dark-pill py-3 px-4 text-right text-sm">سلة المشتريات</button>
+          <button type="button" onclick="openMyOrdersModal(); toggleMenuDrawer();" class="btn-red py-3 px-4 text-right text-sm">طلباتي</button>
+          <button type="button" onclick="navigateTo('admin'); toggleMenuDrawer();" class="px-4 py-3 rounded-xl border border-[#E6E0D5] bg-white font-black text-right text-sm">لوحة إدارة المتجر</button>
+        </div>
+      </div>
+      <div class="text-xs text-[#0C0F12]/70 border-t border-[#0C0F12]/15 pt-3 font-bold">
+        ماجستيك للعناية بالسيارات • جميع الحقوق محفوظة
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER SHOPPING CART & CHECKOUT DRAWER -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 bg-black/70 flex justify-end">
+    <div class="w-full max-w-md bg-[#F6F4EF] text-[#0C0F12] h-full border-r-4 border-[#0C0F12] p-5 overflow-y-auto space-y-5">
+      <div class="flex items-center justify-between border-b border-[#E6E0D5] pb-3">
+        <h2 class="text-xl font-black">سلة المشتريات</h2>
+        <button type="button" onclick="closeCartDrawer()" class="px-3 py-1 rounded-lg bg-[#0C0F12] text-white font-black text-xs">✕</button>
+      </div>
+
+      <div class="thick-box p-3.5 bg-[#FFFFFF] text-xs font-bold text-[#0C0F12] space-y-1.5">
+        <div class="font-black text-[#0C0F12] text-sm" data-i18n="cartDeliveryTitle">مواعيد التوصيل:</div>
+        <p data-i18n="cartDeliveryStandard">• توصيل منتجات المتجر خلال 24 ساعة.</p>
+        <p class="text-[#0C0F12] font-extrabold" data-i18n="cartDeliveryWashException">• استثناء حجز الغسيل: إذا طلبت غسيل سيارة مع المنتجات يتم توصيل طلبك في نفس موعد الغسيل الذي اخترته.</p>
+      </div>
+
+      <div id="cart-items-container" class="space-y-3"></div>
+
+      <form id="checkout-form" onsubmit="confirmWhatsAppOrder(event)" class="thick-card p-4 bg-[#FFFFFF] space-y-3 hidden">
+        <h3 class="text-base font-black text-[#0C0F12] border-b border-[#0C0F12]/15 pb-2">بيانات التوصيل وإتمام الطلب</h3>
+
+        <!-- Delivery Option Toggle: 24h Standard vs With Car Wash Appointment -->
+        <div class="thick-box p-3 bg-[#F6F4EF] space-y-2">
+          <div class="text-xs font-black text-[#0C0F12]" data-i18n="chkDeliveryModeLabel">طريقة استلام الطلب:</div>
+          <label class="flex items-start gap-2 cursor-pointer text-xs font-extrabold">
+            <input type="radio" name="chk-delivery-mode" value="24h" checked onchange="toggleCheckoutWashSlot()" class="mt-0.5 accent-[#0C0F12]" />
+            <span data-i18n="chkMode24h">توصيل عادي خلال 24 ساعة</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer text-xs font-extrabold text-[#0C0F12]">
+            <input type="radio" name="chk-delivery-mode" value="with-wash" onchange="toggleCheckoutWashSlot()" class="mt-0.5 accent-[#0C0F12]" />
+            <span data-i18n="chkModeWithWash">استثناء: توصيل مع حجز غسيل سيارة في نفس موعد الغسيل المختار</span>
+          </label>
+          <div id="chk-wash-slot-wrap" class="hidden pt-1 space-y-2 border-t border-[#0C0F12]/15">
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[11px] font-black mb-1" data-i18n="lblDate">تاريخ الغسيل *</label>
+                <input type="date" id="chk-wash-date" class="input-retro py-1.5 px-2 text-xs" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-black mb-1" data-i18n="lblTime">موعد الغسيل *</label>
+                <select id="chk-wash-time" class="input-retro py-1.5 px-2 text-xs">
+                  <option value="10:00 ص - 1:00 ظ">10:00 ص - 1:00 ظ</option>
+                  <option value="1:00 ظ - 4:00 ع">1:00 ظ - 4:00 ع</option>
+                  <option value="4:00 ع - 7:00 م">4:00 ع - 7:00 م</option>
+                  <option value="7:00 م - 10:30 م">7:00 م - 10:30 م</option>
+                </select>
+              </div>
+            </div>
+            <button type="button" onclick="closeCartDrawer(); navigateTo('wash');" class="w-full py-1.5 rounded-lg bg-[#0C0F12] text-[#C0964F] text-[11px] font-black" data-i18n="chkGoBookWashBtn">
+              أو اضغط هنا لاختيار باقة الغسيل أولاً ←
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1">الاسم بالكامل *</label>
+          <input type="text" id="chk-name" required class="input-retro" placeholder="مثال: أحمد محمود" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1">رقم الهاتف *</label>
+          <input type="tel" id="chk-phone" required class="input-retro" placeholder="010xxxxxxxx" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-xs font-black mb-1">المحافظة *</label>
+            <input type="text" id="chk-gov" required class="input-retro" placeholder="الشيخ زايد" />
+          </div>
+          <div>
+            <label class="block text-xs font-black mb-1">المنطقة *</label>
+            <input type="text" id="chk-area" required class="input-retro" placeholder="الشيخ زايد / 6 أكتوبر" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1">العنوان بالتفصيل *</label>
+          <input type="text" id="chk-address" required class="input-retro" placeholder="الشارع، رقم العمارة، الدور، علامة مميزة" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-black mb-1">ملاحظات إضافية</label>
+          <input type="text" id="chk-notes" class="input-retro" placeholder="أي ملاحظات للتوصيل..." />
+        </div>
+
+        <div class="thick-box p-3 bg-[#F6F4EF] space-y-1.5 text-xs">
+          <div class="font-black text-[#0C0F12]">ملخص الطلب:</div>
+          <div id="checkout-summary-lines" class="space-y-1"></div>
+          <div class="border-t border-[#0C0F12]/20 pt-1.5 flex items-center justify-between text-sm font-black text-[#0C0F12]">
+            <span>الإجمالي الكلي:</span>
+            <span id="checkout-total-price">0 جنيه</span>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full btn-yellow py-3.5 text-sm">
+          تأكيد الطلب عبر واتساب
+        </button>
+        <button type="button" onclick="closeCartDrawer()" class="w-full py-2.5 rounded-xl border border-[#E6E0D5] bg-white text-xs font-black">
+          متابعة التسوق
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MY ORDERS MODAL -->
+  <div id="my-orders-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+    <div class="thick-card w-full max-w-lg bg-[#F6F4EF] p-5 space-y-4 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-[#E6E0D5] pb-3">
+        <h3 class="text-lg font-black text-[#0C0F12]">طلباتي السابقة</h3>
+        <button type="button" onclick="closeMyOrdersModal()" class="px-3 py-1 rounded-lg bg-[#0C0F12] text-white font-black text-xs">✕</button>
+      </div>
+      <div id="my-orders-list" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ADMIN PIN AUTHENTICATION MODAL -->
+  <div id="admin-auth-modal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+    <form onsubmit="verifyAdminPin(event)" class="thick-card w-full max-w-sm bg-[#F6F4EF] p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-[#0C0F12]">دخول لوحة الإدارة</h3>
+        <button type="button" onclick="closeAdminAuthModal()" class="px-2.5 py-1 rounded-lg bg-[#0C0F12] text-white text-xs font-black">✕</button>
+      </div>
+      <p class="text-xs font-bold text-[#0C0F12]/80">
+        أدخل رمز الحماية الخاص بإدارة المتجر للمتابعة.
+      </p>
+      <input type="password" id="admin-pin-input" required class="input-retro text-center text-lg tracking-widest" placeholder="••••" />
+      <button type="submit" class="w-full btn-yellow py-3 text-sm">دخول لوحة التحكم</button>
+    </form>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-[#0C0F12] text-[#C0964F] border border-[#C0964F]/40 text-xs sm:text-sm font-black shadow-2xl"></div>
+
+  <script type="module">
+    // Demo build: no Firebase. Everything stays in this browser (localStorage).
+
+    const DEFAULT_CATEGORIES = [
+      'جميع المنتجات',
+      'شامبو السيارات',
+      'ملمعات السيارات',
+      'منظفات الداخلية',
+      'منظفات الزجاج',
+      'العناية بالإطارات',
+      'الفوط والمايكروفايبر',
+      'أدوات الغسيل',
+      'معطرات السيارات',
+      'إكسسوارات العناية'
+    ];
+
+    const DEMO_PLACEHOLDERS = [
+      {
+        id: 'demo-p1',
+        name: 'شامبو سيارات مركّز 1 لتر',
+        category: 'شامبو السيارات',
+        price: 320,
+        oldPrice: 380,
+        stock: 12,
+        badge: 'الأكثر مبيعاً',
+        description: 'شامبو مركّز برغاوي كتير ومن غير ما يضر الدهان. بيستخدم في المغسلة وبيتباع للعميل.',
+        featured: true,
+        isDemo: true,
+        image: ''
+      },
+      {
+        id: 'demo-p2',
+        name: 'ملمع كاوتش 500 مل',
+        category: 'العناية بالإطارات',
+        price: 180,
+        oldPrice: null,
+        stock: 20,
+        badge: '',
+        description: 'ملمع كاوتش بيدي لون أسود ولمعة من غير ما يلمس.',
+        featured: false,
+        isDemo: true,
+        image: ''
+      },
+      {
+        id: 'demo-p3',
+        name: 'طقم مايكروفايبر للتجفيف (قطعتين)',
+        category: 'الفوط والمايكروفايبر',
+        price: 250,
+        oldPrice: null,
+        stock: 15,
+        badge: '',
+        description: 'قطعتين مايكروفايبر سميكة للتجفيف من غير ما تسيب أثر على الدهان.',
+        featured: false,
+        isDemo: true,
+        image: ''
+      },
+      {
+        id: 'demo-p4',
+        name: 'ملمع تابلوه بحماية UV',
+        category: 'منظفات الداخلية',
+        price: 160,
+        oldPrice: 190,
+        stock: 18,
+        badge: '',
+        description: 'بينضف التابلوه وبيحميه من شمس الصيف، من غير لمعة زيادة.',
+        featured: false,
+        isDemo: true,
+        image: ''
+      },
+      {
+        id: 'demo-p5',
+        name: 'معطر سيارة',
+        category: 'معطرات السيارات',
+        price: 120,
+        oldPrice: null,
+        stock: 25,
+        badge: '',
+        description: 'معطر بيدوم أسبوعين تقريباً، برايحة خفيفة مش تقيلة.',
+        featured: false,
+        isDemo: true,
+        image: ''
+      },
+      {
+        id: 'demo-p6',
+        name: 'فرشاة جنوط',
+        category: 'أدوات الغسيل',
+        price: 90,
+        oldPrice: null,
+        stock: 30,
+        badge: '',
+        description: 'فرشاة بتوصل للجنوط والكاوتش بسهولة.',
+        featured: false,
+        isDemo: true,
+        image: ''
+      }
+    ];
+
+    const WASH_PACKAGES = [
+      {
+        id: 'svc-ext',
+        name: 'غسيل خارجي كامل',
+        nameEn: 'Full Exterior Wash',
+        desc: 'غسيل بالشامبو، تنظيف الجنوط والكاوتش، وتجفيف بالمايكروفايبر.',
+        descEn: 'Shampoo wash, wheels and tyres cleaned, microfiber dry.',
+        price: 150,
+        badge: '',
+        badgeEn: ''
+      },
+      {
+        id: 'svc-full',
+        name: 'غسيل كامل داخلي وخارجي',
+        nameEn: 'Full Interior + Exterior Wash',
+        desc: 'غسيل خارجي كامل + شفط وتنظيف داخلي: تابلوه، أبواب، فرش، وتلميع الزجاج من جوه.',
+        descEn: 'Full exterior wash plus vacuum and interior clean: dashboard, doors, upholstery, inside glass.',
+        price: 250,
+        badge: 'الأكثر طلباً',
+        badgeEn: 'Most Popular'
+      },
+      {
+        id: 'svc-deep',
+        name: 'تنظيف داخلي عميق',
+        nameEn: 'Deep Interior Detailing',
+        desc: 'تنظيف عميق للفرش والكراسي والسقف بالبخار، تعقيم، وحماية للتابلوه ضد الشمس.',
+        descEn: 'Deep steam clean of seats, carpets and headliner, sanitising, and dashboard UV protection.',
+        price: 400,
+        badge: '',
+        badgeEn: ''
+      },
+      {
+        id: 'svc-polish',
+        name: 'تلميع خارجي (بوليش)',
+        nameEn: 'Exterior Polish',
+        desc: 'تلميع على مراحل لإزالة الخدوش السطحية واستعادة لمعان الدهان.',
+        descEn: 'Multi-stage polish that removes light scratches and brings the paint gloss back.',
+        price: 1200,
+        badge: '',
+        badgeEn: ''
+      },
+      {
+        id: 'svc-ceramic',
+        name: 'نانو سيراميك',
+        nameEn: 'Nano Ceramic Coating',
+        desc: 'طبقة حماية سيراميك بتقعد سنة: لمعان أعمق، مقاومة للأتربة والموية، وتنظيف أسهل.',
+        descEn: 'One-year ceramic protection: deeper gloss, dust and water resistance, easier washing.',
+        price: 3500,
+        badge: 'حماية سنة',
+        badgeEn: '1-Year Protection'
+      },
+      {
+        id: 'svc-engine',
+        name: 'تنظيف الموتور بالبخار',
+        nameEn: 'Steam Engine Bay Cleaning',
+        desc: 'تنظيف الموتور بالبخار مع تغطية الأجزاء الكهربائية، من غير مية مضغوطة.',
+        descEn: 'Steam engine bay clean with electrics covered, no pressurised water.',
+        price: 300,
+        badge: '',
+        badgeEn: ''
+      },
+      {
+        id: 'sub-ext-4',
+        name: 'عرض 4 غسلات خارجية',
+        nameEn: '4 Exterior Washes',
+        desc: 'أربع غسلات خارجية كاملة في أي وقت خلال شهر، بسعر أوفر للغسلة.',
+        descEn: 'Four full exterior washes any time within a month, at a lower per-wash price.',
+        price: 520,
+        suvExtra: 80,
+        badge: 'عرض توفير',
+        badgeEn: 'Saver Bundle',
+        isSubscription: true
+      },
+      {
+        id: 'sub-ext-8',
+        name: 'عرض 8 غسلات خارجية',
+        nameEn: '8 Exterior Washes',
+        desc: 'تمانية غسلات خارجية خلال شهرين — أوفر سعر للغسلة.',
+        descEn: 'Eight exterior washes over two months at the lowest per-wash price.',
+        price: 960,
+        suvExtra: 150,
+        badge: 'أوفر سعر',
+        badgeEn: 'Best Value',
+        isSubscription: true
+      },
+      {
+        id: 'sub-full-4',
+        name: 'عرض 4 غسلات كاملة (داخلي + خارجي)',
+        nameEn: '4 Full Washes (In + Out)',
+        desc: 'أربع غسلات كاملة داخلي وخارجي خلال شهر.',
+        descEn: 'Four full interior and exterior washes within a month.',
+        price: 850,
+        suvExtra: 120,
+        badge: 'الأكثر طلباً',
+        badgeEn: 'Most Popular',
+        isSubscription: true
+      }
+    ];
+
+    const I18N = {
+      ar: {
+        headerSub: '',
+        navGateway: 'البوابة الرئيسية',
+        navWash: 'حجز غسيل سيارة',
+        navStore: 'متجر العناية',
+        cartBtn: 'السلة',
+        myOrdersBtn: 'طلباتي',
+        suezBadge: 'الشيخ زايد — مول السرايا',
+        loyaltyBadge: '5 غسلات + 1 مجاناً',
+        gatewayHeadline: 'عربيتك تستاهل <span class="text-[#C0964F]">ماجستيك</span> اختار خدمتك الآن',
+        gatewaySubtext: 'احجز ميعادك في مغسلة ماجستيك جوه مول السرايا في الشيخ زايد أو اطلب منتجات العناية من المتجر (توصيل خلال 24 ساعة، أو في نفس موعد الغسيل إذا طلبت غسيلاً مع المنتجات).',
+        washCardTag: 'الشيخ زايد • مول السرايا',
+        washCardTitle: '1. حجز غسيل سيارة',
+        washCardDesc: 'باقات تبدأ من <span class="text-[#0C0F12] font-black">150 جنيه</span>: غسيل خارجي، تنظيف داخلي، تلميع وسيراميك — واختار الميعاد اللي يناسبك.',
+        washCardBtn: 'احجز موعد غسيل الآن ←',
+        storeCardTag: 'منتجات العناية والتلميع',
+        storeCardTitle: '2. متجر منتجات العناية',
+        storeCardDesc: 'توصيل المنتجات خلال 24 ساعة — وإذا حجزت غسيلاً معها تصلك في نفس موعد الغسيل.',
+        storeCardBtn: 'ادخل متجر المنتجات ←',
+        suezCoverageTitle: 'تواصل معانا على واتساب',
+        washPageTitle: 'باقات غسيل السيارات وحجز المواعيد',
+        washPageSub: 'الشيخ زايد — مول السرايا • تبدأ من 150 جنيه',
+        monthlySubTitle: 'باقات الاشتراك الشهرية',
+        monthlySubSub: 'وفر أكثر مع اشتراك شهري ثابت لعربيتك في الشيخ زايد',
+        browseStoreBtn: 'تصفح المتجر',
+        backHomeBtn: '← البوابة الرئيسية',
+        carSizeLabel: 'اختر حجم السيارة:',
+        sizeSedan: 'سيدان / هاتشباك',
+        sizeSuv: 'SUV / عربية عائلية',
+        washFormTitle: 'بيانات حجز موعد الغسيل عبر واتساب',
+        washFormSub: 'املأ البيانات وهنجهزلك رسالة الحجز على واتساب على طول — من غير مكالمات ولا انتظار.',
+        lblFullName: 'الاسم بالكامل *',
+        lblPhone: 'رقم الهاتف / واتساب *',
+        lblDistrict: 'منطقة الاستلام *',
+        lblSelectedPkg: 'الباقة المختارة *',
+        lblDate: 'التاريخ المناسب *',
+        lblTime: 'الفترة الزمنية المفضلة *',
+        lblWaterSource: 'هتيجي بنفسك ولا نستلم العربية من عندك؟ *',
+        waterYes: 'هاجي بنفسي للمغسلة',
+        waterNo: 'محتاج استلام وتوصيل (زايد وأكتوبر)',
+        lblAddress: 'العنوان بالتفصيل (لو طالب استلام) *',
+        lblCarNotes: 'موديل السيارة وملاحظات إضافية',
+        sumPkgPrefix: 'الباقة المختارة:',
+        sumWashTotal: 'إجمالي الغسيل',
+        confirmWashBtn: 'تأكيد حجز الغسيل عبر واتساب',
+        storeHeroTag: 'عروض العناية بالسيارات',
+        storeHeroTitle: 'كل اللي <span class="text-[#C0964F]">عربيتك</span> محتاجاه في <span class="text-[#C0964F]">مكان واحد</span>',
+        storeHeroSub: 'منتجات العناية والتنظيف والتلميع عشان تحافظ على عربيتك بأفضل حالة.',
+        deliveryPolicyNote: 'توصيل منتجات المتجر خلال 24 ساعة — وإذا طلبت غسيل سيارة مع المنتجات يتم توصيل طلبك في نفس موعد الغسيل المختار.',
+        cartDeliveryTitle: 'مواعيد التوصيل:',
+        cartDeliveryStandard: '• توصيل منتجات المتجر خلال 24 ساعة.',
+        cartDeliveryWashException: '• استثناء حجز الغسيل: إذا طلبت غسيل سيارة مع المنتجات يتم توصيل طلبك في نفس موعد الغسيل الذي اخترته.',
+        chkDeliveryModeLabel: 'طريقة استلام الطلب:',
+        chkMode24h: 'توصيل عادي خلال 24 ساعة',
+        chkModeWithWash: 'استثناء: توصيل مع حجز غسيل سيارة في نفس موعد الغسيل المختار',
+        chkGoBookWashBtn: 'أو اضغط هنا لاختيار باقة الغسيل أولاً ←',
+        browseNowBtn: 'تصفح المنتجات الآن ↓',
+        bookWashFromStoreBtn: 'حجز غسيل سيارة 🚗',
+        adminDashBtn: 'لوحة إدارة المتجر',
+        footerBrand: 'ماجستيك',
+        footerRights: 'جميع الحقوق محفوظة',
+        currency: 'جنيه',
+        choosePkgBtn: 'اختيار الباقة',
+        addToCartBtn: 'أضف للسلة +'
+      },
+      en: {
+        headerSub: '',
+        navGateway: 'Home Gateway',
+        navWash: 'Book Car Wash',
+        navStore: 'Car Care Store',
+        cartBtn: 'Cart',
+        myOrdersBtn: 'My Orders',
+        suezBadge: 'Sheikh Zayed — Saraya Mall',
+        loyaltyBadge: '5 Washes + 1 FREE',
+        gatewayHeadline: 'Your Car Deserves <span class="text-[#C0964F]">MAJESTIC</span> Choose Your Service',
+        gatewaySubtext: 'Book your wash at our Saraya Mall shop in Sheikh Zayed or order store products (24-hour delivery, or delivered at your chosen wash slot if ordered with a car wash).',
+        washCardTag: 'Sheikh Zayed • Saraya Mall',
+        washCardTitle: '1. Book a Car Wash',
+        washCardDesc: 'Packages starting at <span class="text-[#0C0F12] font-black">150 EGP</span>: exterior wash, interior cleaning, polish and ceramic coating — pick your slot.',
+        washCardBtn: 'Book Wash Appointment →',
+        storeCardTag: 'Detailing & Care Products',
+        storeCardTitle: '2. Car Care Online Store',
+        storeCardDesc: '24-hour product delivery — or delivered during your chosen car wash time if ordered together.',
+        storeCardBtn: 'Enter Car Care Store →',
+        suezCoverageTitle: 'Talk to us on WhatsApp',
+        washPageTitle: 'Car Wash Packages & Reservations',
+        washPageSub: 'Sheikh Zayed — Saraya Mall • Starting from 150 EGP',
+        monthlySubTitle: 'Monthly Subscription Packages',
+        monthlySubSub: 'Save more with a recurring monthly plan for your car in Sheikh Zayed',
+        browseStoreBtn: 'Browse Store',
+        backHomeBtn: '← Main Gateway',
+        carSizeLabel: 'Select Vehicle Size:',
+        sizeSedan: 'Sedan / Hatchback',
+        sizeSuv: 'SUV / Large car',
+        washFormTitle: 'Confirm Car Wash Appointment via WhatsApp',
+        washFormSub: 'Fill in your details below to send your reservation via WhatsApp (any cart products are delivered at your chosen wash time).',
+        lblFullName: 'Full Name *',
+        lblPhone: 'Phone / WhatsApp Number *',
+        lblDistrict: 'Pickup Area *',
+        lblSelectedPkg: 'Selected Package *',
+        lblDate: 'Preferred Date *',
+        lblTime: 'Preferred Time Slot *',
+        lblWaterSource: 'Will you come to us, or should we pick up your car? *',
+        waterYes: 'I will come to the shop',
+        waterNo: 'I need pickup & delivery (Zayed & October)',
+        lblAddress: 'Detailed Address (if pickup) *',
+        lblCarNotes: 'Car Model & Additional Notes',
+        sumPkgPrefix: 'Selected Package:',
+        sumWashTotal: 'Wash Total',
+        confirmWashBtn: 'Confirm Wash Booking via WhatsApp',
+        storeHeroTag: 'Car Care Offers',
+        storeHeroTitle: 'Everything Your <span class="text-[#C0964F]">Car</span> Needs in <span class="text-[#C0964F]">One Place</span>',
+        storeHeroSub: 'Cleaning, detailing, and polishing products to keep your car in peak condition.',
+        deliveryPolicyNote: 'Store orders deliver within 24 hours — exception: if you book a car wash with products, your order arrives at your chosen washing time.',
+        cartDeliveryTitle: 'Delivery Timing:',
+        cartDeliveryStandard: '• Store product orders are delivered within 24 hours.',
+        cartDeliveryWashException: '• Car wash exception: if you order a car wash with your products, your order is delivered at the washing time you chose.',
+        chkDeliveryModeLabel: 'Delivery Schedule:',
+        chkMode24h: 'Standard 24-Hour Delivery',
+        chkModeWithWash: 'Exception: Deliver with my car wash at my chosen washing time',
+        chkGoBookWashBtn: 'Or click here to choose a car wash package first →',
+        browseNowBtn: 'Browse Products Now ↓',
+        bookWashFromStoreBtn: 'Book Car Wash 🚗',
+        adminDashBtn: 'Store Admin Dashboard',
+        footerBrand: 'MAJESTIC',
+        footerRights: 'All Rights Reserved',
+        currency: 'EGP',
+        choosePkgBtn: 'Select Package',
+        addToCartBtn: 'Add to Cart +'
+      }
+    };
+
+    let state = {
+      lang: 'ar',
+      categories: [...DEFAULT_CATEGORIES],
+      products: [...DEMO_PLACEHOLDERS],
+      cart: [],
+      orders: [],
+      activeCategory: 'جميع المنتجات',
+      activePromoFilter: '',
+      washCarSize: 'sedan',
+      isAdminAuthenticated: false,
+      uploadedImageBase64: '',
+      settings: {
+        whatsapp: '201000000000',
+        storeName: 'ماجستيك للعناية بالسيارات',
+        instagram: '',
+        tiktok: '',
+        adminPin: '1107'
+      }
+    };
+
+    try {
+      const savedCart = localStorage.getItem('majestic_demo_cart_v1');
+      if (savedCart) state.cart = JSON.parse(savedCart);
+    } catch (e) {}
+
+    function saveCartLocally() {
+      try {
+        localStorage.setItem('majestic_demo_cart_v1', JSON.stringify(state.cart));
+      } catch (e) {}
+    }
+
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'majestic-demo';
+
+    async function initDatabase() {
+      try {
+        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          const firebaseConfig = JSON.parse(__firebase_config);
+          const app = initializeApp(firebaseConfig);
+          db = getFirestore(app);
+          auth = getAuth(app);
+
+          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+            const cred = await signInWithCustomToken(auth, __initial_auth_token);
+            currentUser = cred.user;
+          } else {
+            const cred = await signInAnonymously(auth);
+            currentUser = cred.user;
+          }
+
+          if (!currentUser) return;
+
+          const prodCol = collection(db, 'artifacts', appId, 'public', 'data', 'store_products');
+          onSnapshot(prodCol, (snap) => {
+            if (!snap.empty) {
+              const items = [];
+              snap.forEach((d) => items.push({ id: d.id, ...d.data() }));
+              state.products = items;
+            }
+            renderAll();
+          });
+
+          const metaDoc = doc(db, 'artifacts', appId, 'public', 'data', 'store_meta', 'config');
+          onSnapshot(metaDoc, (snap) => {
+            if (snap.exists()) {
+              const data = snap.data();
+              if (Array.isArray(data.categories) && data.categories.length) {
+                state.categories = data.categories;
+              }
+              if (data.settings) {
+                state.settings = { ...state.settings, ...data.settings };
+                if (state.settings.adminPin === '1234') state.settings.adminPin = '1107';
+              }
+            }
+            renderAll();
+          });
+
+          const ordersCol = collection(db, 'artifacts', appId, 'public', 'data', 'store_orders');
+          onSnapshot(ordersCol, (snap) => {
+            const list = [];
+            snap.forEach((d) => list.push({ id: d.id, ...d.data() }));
+            list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            state.orders = list;
+            renderAdminOrders();
+            renderMyOrders();
+          });
+        }
+      } catch (err) {
+        console.warn('Local mode active');
+      }
+    }
+
+    async function persistProduct(product) {
+      if (db && currentUser) {
+        await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'store_products', product.id), product);
+      }
+    }
+
+    async function removeProductFromDb(productId) {
+      if (db && currentUser) {
+        await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'store_products', productId));
+      }
+    }
+
+    async function persistMeta() {
+      if (db && currentUser) {
+        await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'store_meta', 'config'), {
+          categories: state.categories,
+          settings: state.settings
+        });
+      }
+    }
+
+    async function persistOrder(order) {
+      if (db && currentUser) {
+        await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'store_orders', order.id), order);
+      }
+    }
+
+    window.showToast = function (msg) {
+      const box = document.getElementById('toast-box');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => box.classList.add('hidden'), 2400);
+    };
+
+    window.navigateTo = function (view) {
+      if (view === 'admin' && !state.isAdminAuthenticated) {
+        document.getElementById('admin-auth-modal').classList.remove('hidden');
+        return;
+      }
+      document.getElementById('view-gateway').classList.toggle('hidden', view !== 'gateway');
+      document.getElementById('view-wash').classList.toggle('hidden', view !== 'wash');
+      document.getElementById('view-store').classList.toggle('hidden', view !== 'store');
+      document.getElementById('view-admin').classList.toggle('hidden', view !== 'admin');
+
+      ['gateway', 'wash', 'store'].forEach((tab) => {
+        const btn = document.getElementById(`nav-btn-${tab}`);
+        if (btn) {
+          btn.className =
+            tab === view
+              ? 'px-3.5 py-1.5 rounded-xl bg-[#C0964F] text-[#0C0F12] font-black text-xs'
+              : 'px-3.5 py-1.5 rounded-xl bg-[#F6F4EF]/10 text-[#F6F4EF] hover:bg-[#C0964F] hover:text-[#0C0F12] font-black text-xs';
+        }
+      });
+
+      if (view === 'wash') renderWashSection();
+      if (view === 'admin') renderAdminAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    window.toggleLanguage = function () {
+      state.lang = state.lang === 'ar' ? 'en' : 'ar';
+      const isAr = state.lang === 'ar';
+      document.documentElement.lang = state.lang;
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('lang-switch-btn').textContent = isAr ? 'EN' : 'AR';
+      applyTranslations();
+      renderWashSection();
+      renderProductGrid();
+    };
+
+    function applyTranslations() {
+      const dict = I18N[state.lang] || I18N.ar;
+      const isAr = state.lang === 'ar';
+      const headerBrandEl = document.getElementById('header-brand-title');
+      if (headerBrandEl) headerBrandEl.textContent = isAr ? 'ماجستيك' : 'MAJESTIC';
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+    }
+
+    window.setWashCarSize = function (size) {
+      state.washCarSize = size;
+      document.getElementById('wash-size-sedan').classList.toggle('active', size === 'sedan');
+      document.getElementById('wash-size-suv').classList.toggle('active', size === 'suv');
+      renderWashSection();
+    };
+
+    function getWashPackagePrice(pkg) {
+      if (state.washCarSize !== 'suv') return pkg.price;
+      return pkg.price + (pkg.suvExtra || 50);
+    }
+
+    function renderWashSection() {
+      const container = document.getElementById('wash-packages-container');
+      const subContainer = document.getElementById('monthly-packages-container');
+      if (!container) return;
+      const dict = I18N[state.lang] || I18N.ar;
+      const isAr = state.lang === 'ar';
+
+      const singlePackages = WASH_PACKAGES.filter((p) => !p.isSubscription);
+      const subPackages = WASH_PACKAGES.filter((p) => p.isSubscription);
+
+      const renderPkgCard = (pkg) => {
+        const price = getWashPackagePrice(pkg);
+        const badgeTxt = isAr ? pkg.badge : pkg.badgeEn;
+        return `
+          <div class="thick-card p-5 sm:p-6 flex flex-col justify-between gap-4 relative ${pkg.isSubscription ? 'bg-[#F6F4EF]' : ''}">
+            ${badgeTxt ? `<span class="self-start px-3 py-1 rounded-full ${pkg.isSubscription ? 'bg-[#0C0F12] text-white' : 'bg-[#C0964F] text-[#171104]'} text-[11px] font-extrabold">${badgeTxt}</span>` : ''}
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-black text-[#0C0F12]">${isAr ? pkg.name : pkg.nameEn}</h3>
+              <p class="text-xs sm:text-sm font-bold text-[#0C0F12]/80 leading-relaxed">${isAr ? pkg.desc : pkg.descEn}</p>
+            </div>
+            <div class="pt-3 border-t border-[#E6E0D5] flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-1">
+                <span class="text-2xl sm:text-3xl font-black text-[#0C0F12]">${price}</span>
+                <span class="text-xs sm:text-sm font-black text-[#0C0F12]">${dict.currency}</span>
+              </div>
+              <button type="button" onclick="chooseWashPackage('${pkg.id}')" class="btn-yellow px-4 py-2.5 text-xs">
+                ${dict.choosePkgBtn}
+              </button>
+            </div>
+          </div>
+        `;
+      };
+
+      container.innerHTML = singlePackages.map(renderPkgCard).join('');
+      if (subContainer) subContainer.innerHTML = subPackages.map(renderPkgCard).join('');
+
+      const sel = document.getElementById('wash-package-select');
+      const prevVal = sel.value || WASH_PACKAGES[0].id;
+      sel.innerHTML = WASH_PACKAGES.map((pkg) => {
+        const p = getWashPackagePrice(pkg);
+        return `<option value="${pkg.id}">${isAr ? pkg.name : pkg.nameEn} (${p} ${dict.currency})</option>`;
+      }).join('');
+      sel.value = prevVal;
+
+      const dateEl = document.getElementById('wash-date');
+      if (dateEl && !dateEl.value) dateEl.valueAsDate = new Date();
+
+      updateWashBookingSummary();
+    }
+
+    window.chooseWashPackage = function (pkgId) {
+      document.getElementById('wash-package-select').value = pkgId;
+      updateWashBookingSummary();
+      document.getElementById('wash-reservation-form').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.updateWashBookingSummary = function () {
+      const selId = document.getElementById('wash-package-select').value || WASH_PACKAGES[0].id;
+      const pkg = WASH_PACKAGES.find((p) => p.id === selId) || WASH_PACKAGES[0];
+      const price = getWashPackagePrice(pkg);
+      const dict = I18N[state.lang] || I18N.ar;
+      const isAr = state.lang === 'ar';
+
+      document.getElementById('wash-sum-pkg').textContent = `${isAr ? pkg.name : pkg.nameEn} (${state.washCarSize === 'suv' ? 'SUV' : (isAr ? 'سيدان' : 'Sedan')})`;
+      document.getElementById('wash-sum-total').textContent = `${price} ${dict.currency}`;
+
+      const cartNote = document.getElementById('wash-sum-cart-note');
+      const cartCount = state.cart.reduce((sum, i) => sum + i.qty, 0);
+      if (cartCount > 0) {
+        cartNote.textContent = isAr
+          ? `+ لديك (${cartCount}) منتج في السلة وسيتم توصيلهم معك في نفس موعد الغسيل المختار`
+          : `+ You have (${cartCount}) cart item(s) — delivered with your car at your chosen wash slot`;
+        cartNote.classList.remove('hidden');
+      } else {
+        cartNote.classList.add('hidden');
+      }
+    };
+
+    window.submitWashReservation = async function (e) {
+      e.preventDefault();
+      const customerName = document.getElementById('wash-cust-name').value.trim();
+      const customerPhone = document.getElementById('wash-cust-phone').value.trim();
+      const district = document.getElementById('wash-district').value;
+      const address = document.getElementById('wash-address').value.trim();
+      const notes = document.getElementById('wash-notes').value.trim();
+      const date = document.getElementById('wash-date').value;
+      const time = document.getElementById('wash-time').value;
+      const waterSource = document.querySelector('input[name="wash-water-source"]:checked')?.value || 'هاجي بنفسي للمغسلة';
+
+      const selId = document.getElementById('wash-package-select').value || WASH_PACKAGES[0].id;
+      const pkg = WASH_PACKAGES.find((p) => p.id === selId) || WASH_PACKAGES[0];
+      const washPrice = getWashPackagePrice(pkg);
+
+      const validCart = state.cart
+        .map((c) => {
+          const p = state.products.find((prod) => prod.id === c.id);
+          return p ? { ...p, qty: c.qty } : null;
+        })
+        .filter(Boolean);
+      const productsTotal = validCart.reduce((sum, i) => sum + Number(i.price) * i.qty, 0);
+      const grandTotal = washPrice + productsTotal;
+
+      const orderId = 'WASH-' + Date.now().toString().slice(-6);
+      const deliveryTimingNote = validCart.length > 0
+        ? `توصيل المنتجات مع الغسيل في الموعد المختار: ${date} (${time})`
+        : `موعد الغسيل: ${date} (${time})`;
+
+      const orderRecord = {
+        id: orderId,
+        customerName,
+        customerPhone,
+        deliveryAddress: `الشيخ زايد - ${district} - ${address}`,
+        notes: notes ? `${notes} | ${deliveryTimingNote}` : deliveryTimingNote,
+        items: [
+          { id: pkg.id, name: `حجز غسيل: ${pkg.name} (${state.washCarSize === 'suv' ? 'SUV' : 'سيدان'})`, qty: 1, price: washPrice },
+          ...validCart.map((i) => ({ id: i.id, name: i.name, qty: i.qty, price: Number(i.price) }))
+        ],
+        total: grandTotal,
+        status: 'حجز غسيل قيد التأكيد',
+        createdAt: Date.now()
+      };
+
+      state.orders.unshift(orderRecord);
+      await persistOrder(orderRecord);
+
+      let msg = `*طلب حجز غسيل سيارة — ماجستيك (الشيخ زايد)*\n`;
+      msg += `رقم الحجز: ${orderId}\n`;
+      msg += `الاسم: ${customerName}\n`;
+      msg += `رقم الهاتف: ${customerPhone}\n`;
+      msg += `المنطقة: ${district}\n`;
+      msg += `العنوان بالتفصيل: ${address}\n`;
+      msg += `الباقة: ${pkg.name} (${state.washCarSize === 'suv' ? 'SUV' : 'سيدان'}) — ${washPrice} جنيه\n`;
+      msg += `طريقة الاستلام: ${waterSource}\n`;
+      msg += `الموعد: ${date} (${time})\n`;
+      if (notes) msg += `ملاحظات: ${notes}\n`;
+
+      if (validCart.length > 0) {
+        msg += `\n*منتجات مضافة من المتجر (يتم توصيلها في نفس موعد الغسيل المختار: ${date} | ${time}):*\n`;
+        validCart.forEach((item, idx) => {
+          msg += `${idx + 1}. ${item.name} (×${item.qty}) = ${Number(item.price) * item.qty} جنيه\n`;
+        });
+      }
+      msg += `\n*الإجمالي النهائي: ${grandTotal} جنيه*`;
+
+      showToast('تم تجهيز حجز الغسيل وتحويلك إلى واتساب');
+      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
+      window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    };
+
+    window.closeAdminAuthModal = function () {
+      document.getElementById('admin-auth-modal').classList.add('hidden');
+    };
+
+    window.verifyAdminPin = function (e) {
+      e.preventDefault();
+      const entered = document.getElementById('admin-pin-input').value.trim();
+      if (entered === state.settings.adminPin) {
+        state.isAdminAuthenticated = true;
+        document.getElementById('admin-pin-input').value = '';
+        closeAdminAuthModal();
+        navigateTo('admin');
+        showToast('تم الدخول للوحة الإدارة بنجاح');
+      } else {
+        showToast('رمز الحماية غير صحيح');
+      }
+    };
+
+    window.logoutAdmin = function () {
+      state.isAdminAuthenticated = false;
+      navigateTo('store');
+      showToast('تم تسجيل الخروج من لوحة الإدارة');
+    };
+
+    window.toggleMenuDrawer = function () {
+      document.getElementById('menu-drawer').classList.toggle('hidden');
+    };
+
+    window.openCartDrawer = function () {
+      renderCartDrawer();
+      const chkDateEl = document.getElementById('chk-wash-date');
+      if (chkDateEl && !chkDateEl.value) chkDateEl.valueAsDate = new Date();
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    };
+
+    window.toggleCheckoutWashSlot = function () {
+      const mode = document.querySelector('input[name="chk-delivery-mode"]:checked')?.value || '24h';
+      const wrap = document.getElementById('chk-wash-slot-wrap');
+      if (wrap) wrap.classList.toggle('hidden', mode !== 'with-wash');
+    };
+
+    window.closeCartDrawer = function () {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    };
+
+    window.openMyOrdersModal = function () {
+      renderMyOrders();
+      document.getElementById('my-orders-modal').classList.remove('hidden');
+    };
+
+    window.closeMyOrdersModal = function () {
+      document.getElementById('my-orders-modal').classList.add('hidden');
+    };
+
+    window.selectCategory = function (cat) {
+      state.activeCategory = cat;
+      state.activePromoFilter = '';
+      renderCategoryButtons();
+      renderProductGrid();
+    };
+
+    window.filterByPromo = function (badge) {
+      state.activePromoFilter = state.activePromoFilter === badge ? '' : badge;
+      state.activeCategory = 'جميع المنتجات';
+      renderCategoryButtons();
+      renderProductGrid();
+      document.getElementById('catalog-section').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.resetFilters = function () {
+      state.activeCategory = 'جميع المنتجات';
+      state.activePromoFilter = '';
+      document.getElementById('store-search-input').value = '';
+      renderCategoryButtons();
+      renderProductGrid();
+    };
+
+    function renderCategoryButtons() {
+      const bar = document.getElementById('category-buttons-bar');
+      bar.innerHTML = state.categories.map((cat) => {
+        const isActive = state.activeCategory === cat && !state.activePromoFilter;
+        return `
+          <button type="button" onclick="selectCategory('${cat.replace(/'/g, "\\'")}')" class="btn-dark-pill ${isActive ? 'active' : ''} px-4 py-2 text-xs sm:text-sm whitespace-nowrap shrink-0">
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function getEmptyProductIllustration() {
+      return `
+        <div class="w-full h-40 sm:h-44 bg-[#F6F4EF] border-b border-[#E6E0D5] flex flex-col items-center justify-center p-4 text-center">
+          <svg class="w-16 h-16 text-[#0C0F12]/40 mb-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span class="text-xs font-extrabold text-[#0C0F12]/60">صورة المنتج (تُضاف من لوحة الإدارة)</span>
+        </div>
+      `;
+    }
+
+    window.renderProductGrid = function () {
+      const grid = document.getElementById('products-grid');
+      const searchQ = (document.getElementById('store-search-input').value || '').trim().toLowerCase();
+      const dict = I18N[state.lang] || I18N.ar;
+
+      let filtered = state.products.filter((p) => {
+        const matchCat = state.activeCategory === 'جميع المنتجات' || p.category === state.activeCategory;
+        const matchPromo = !state.activePromoFilter || p.badge === state.activePromoFilter;
+        const matchSearch = !searchQ || p.name.toLowerCase().includes(searchQ) || (p.description || '').toLowerCase().includes(searchQ);
+        return matchCat && matchPromo && matchSearch;
+      });
+
+      filtered.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+
+      document.getElementById('visible-products-count').textContent = filtered.length;
+      document.getElementById('clear-filter-btn').classList.toggle('hidden', state.activeCategory === 'جميع المنتجات' && !state.activePromoFilter && !searchQ);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 thick-card p-8 text-center space-y-3">
+            <div class="text-lg font-black text-[#0C0F12]">لا توجد منتجات مطابقة حالياً</div>
+            <p class="text-xs font-bold text-[#0C0F12]/70">يمكنك إضافة منتجات جديدة وصورها بسهولة من لوحة إدارة المتجر.</p>
+            <button type="button" onclick="navigateTo('admin')" class="btn-yellow px-5 py-2.5 text-xs">+ إضافة منتج من لوحة الإدارة</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((p) => {
+        const outOfStock = Number(p.stock) <= 0;
+        const imageHtml = p.image
+          ? `<div class="w-full h-40 sm:h-44 bg-white border-b border-[#E6E0D5] overflow-hidden flex items-center justify-center p-3">
+               <img src="${p.image}" alt="${p.name}" class="w-full h-full object-contain" onerror="this.style.display='none'" />
+             </div>`
+          : getEmptyProductIllustration();
+
+        return `
+          <article class="thick-card overflow-hidden flex flex-col justify-between relative">
+            <div class="absolute top-3 right-3 z-10 flex flex-wrap gap-1.5">
+              ${p.badge ? `<span class="px-3 py-1 rounded-xl bg-[#C0964F] text-[#0C0F12] border border-[#E6E0D5] text-xs font-black shadow-sm">${p.badge}</span>` : ''}
+              ${p.isDemo ? `<span class="px-2.5 py-1 rounded-xl bg-[#0C0F12] text-white border border-[#E6E0D5] text-[11px] font-black">نموذج تجريبي</span>` : ''}
+            </div>
+
+            <div>
+              ${imageHtml}
+              <div class="p-4 sm:p-5 space-y-2">
+                <div class="text-[11px] font-extrabold text-[#0C0F12]/65">${p.category}</div>
+                <h3 class="text-lg sm:text-xl font-black text-[#0C0F12] leading-snug">${p.name}</h3>
+                <p class="text-xs sm:text-sm font-normal text-[#0C0F12]/85 leading-relaxed">${p.description || ''}</p>
+              </div>
+            </div>
+
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 flex items-center justify-between gap-3">
+              <div>
+                ${p.oldPrice ? `<div class="text-xs font-bold text-[#0C0F12]/50 line-through">${p.oldPrice} ${dict.currency}</div>` : ''}
+                <div class="flex items-baseline gap-1">
+                  <span class="text-2xl sm:text-3xl font-black text-[#0C0F12]">${p.price}</span>
+                  <span class="text-sm sm:text-base font-black text-[#0C0F12]">${dict.currency}</span>
+                </div>
+              </div>
+
+              ${
+                outOfStock
+                  ? `<span class="px-4 py-2.5 rounded-xl bg-[#0C0F12]/15 text-[#0C0F12]/60 text-xs font-black">نفدت الكمية</span>`
+                  : `<button type="button" onclick="addToCart('${p.id}')" class="btn-yellow px-4 sm:px-5 py-3 text-xs sm:text-sm shrink-0">
+                       ${dict.addToCartBtn}
+                     </button>`
+              }
+            </div>
+          </article>
+        `;
+      }).join('');
+    };
+
+    window.addToCart = function (productId) {
+      const prod = state.products.find((p) => p.id === productId);
+      if (!prod) return;
+      const existing = state.cart.find((item) => item.id === productId);
+      if (existing) {
+        if (existing.qty >= Number(prod.stock || 99)) {
+          showToast('وصلت للحد الأقصى المتوفر في المخزون');
+          return;
+        }
+        existing.qty += 1;
+      } else {
+        state.cart.push({ id: prod.id, qty: 1 });
+      }
+      saveCartLocally();
+      updateHeaderCartBadge();
+      updateWashBookingSummary();
+      showToast(`تمت إضافة "${prod.name}" للسلة`);
+    };
+
+    window.changeCartQty = function (productId, delta) {
+      const idx = state.cart.findIndex((i) => i.id === productId);
+      if (idx === -1) return;
+      const prod = state.products.find((p) => p.id === productId);
+      const nextQty = state.cart[idx].qty + delta;
+      if (nextQty <= 0) state.cart.splice(idx, 1);
+      else if (prod && nextQty > Number(prod.stock || 99)) {
+        showToast('الكمية المطلوبة غير متوفرة بالمخزون');
+        return;
+      } else state.cart[idx].qty = nextQty;
+      saveCartLocally();
+      updateHeaderCartBadge();
+      updateWashBookingSummary();
+      renderCartDrawer();
+    };
+
+    window.removeCartItem = function (productId) {
+      state.cart = state.cart.filter((i) => i.id !== productId);
+      saveCartLocally();
+      updateHeaderCartBadge();
+      updateWashBookingSummary();
+      renderCartDrawer();
+    };
+
+    function updateHeaderCartBadge() {
+      const totalCount = state.cart.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById('header-cart-count').textContent = totalCount;
+    }
+
+    function renderCartDrawer() {
+      const container = document.getElementById('cart-items-container');
+      const checkoutForm = document.getElementById('checkout-form');
+
+      const validCart = state.cart
+        .map((c) => {
+          const p = state.products.find((prod) => prod.id === c.id);
+          return p ? { ...p, qty: c.qty } : null;
+        })
+        .filter(Boolean);
+
+      if (validCart.length === 0) {
+        container.innerHTML = `
+          <div class="thick-card p-6 text-center space-y-3">
+            <div class="text-base font-black">سلة المشتريات فارغة حالياً</div>
+            <p class="text-xs font-bold text-[#0C0F12]/70">أضف منتجات العناية بالسيارات من المتجر للبدء.</p>
+          </div>
+        `;
+        checkoutForm.classList.add('hidden');
+        return;
+      }
+
+      checkoutForm.classList.remove('hidden');
+
+      let totalAmount = 0;
+      container.innerHTML = validCart.map((item) => {
+        const lineTotal = Number(item.price) * item.qty;
+        totalAmount += lineTotal;
+        return `
+          <div class="thick-box p-3 bg-[#FFFFFF] flex items-center justify-between gap-2">
+            <div class="space-y-1">
+              <div class="text-xs sm:text-sm font-black text-[#0C0F12]">${item.name}</div>
+              <div class="text-xs font-extrabold text-[#0C0F12]">${item.price} جنيه × ${item.qty} = ${lineTotal} جنيه</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="changeCartQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-[#0C0F12] text-white font-black">-</button>
+              <span class="w-6 text-center text-xs font-black">${item.qty}</span>
+              <button type="button" onclick="changeCartQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-[#C0964F] text-[#0C0F12] border border-[#0C0F12] font-black">+</button>
+              <button type="button" onclick="removeCartItem('${item.id}')" class="w-7 h-7 rounded-lg bg-[#0C0F12] text-white font-black text-xs">✕</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('checkout-summary-lines').innerHTML = validCart
+        .map((i) => `<div class="flex justify-between"><span>${i.name} (×${i.qty})</span><span class="font-bold">${Number(i.price) * i.qty} جنيه</span></div>`)
+        .join('');
+      document.getElementById('checkout-total-price').textContent = `${totalAmount} جنيه`;
+    }
+
+    window.confirmWhatsAppOrder = async function (e) {
+      e.preventDefault();
+      const validCart = state.cart
+        .map((c) => {
+          const p = state.products.find((prod) => prod.id === c.id);
+          return p ? { ...p, qty: c.qty } : null;
+        })
+        .filter(Boolean);
+
+      if (validCart.length === 0) return;
+
+      const customerName = document.getElementById('chk-name').value.trim();
+      const customerPhone = document.getElementById('chk-phone').value.trim();
+      const gov = document.getElementById('chk-gov').value.trim();
+      const area = document.getElementById('chk-area').value.trim();
+      const address = document.getElementById('chk-address').value.trim();
+      const notes = document.getElementById('chk-notes').value.trim();
+      const fullAddress = `${gov} - ${area} - ${address}`;
+
+      const deliveryMode = document.querySelector('input[name="chk-delivery-mode"]:checked')?.value || '24h';
+      const washDate = document.getElementById('chk-wash-date')?.value || '';
+      const washTime = document.getElementById('chk-wash-time')?.value || '';
+      const deliveryWindowText = deliveryMode === 'with-wash'
+        ? `استثناء حجز الغسيل: التوصيل في نفس موعد الغسيل المختار (${washDate} | ${washTime})`
+        : 'التوصيل العادي خلال 24 ساعة';
+
+      const totalAmount = validCart.reduce((sum, i) => sum + Number(i.price) * i.qty, 0);
+      const orderId = 'ORD-' + Date.now().toString().slice(-6);
+
+      const orderRecord = {
+        id: orderId,
+        customerName,
+        customerPhone,
+        deliveryAddress: fullAddress,
+        notes: notes ? `${notes} | ${deliveryWindowText}` : deliveryWindowText,
+        items: validCart.map((i) => ({ id: i.id, name: i.name, qty: i.qty, price: Number(i.price) })),
+        total: totalAmount,
+        status: 'قيد المراجعة',
+        createdAt: Date.now()
+      };
+
+      state.orders.unshift(orderRecord);
+      await persistOrder(orderRecord);
+
+      for (const item of validCart) {
+        const prod = state.products.find((p) => p.id === item.id);
+        if (prod) {
+          prod.stock = Math.max(0, Number(prod.stock || 0) - item.qty);
+          await persistProduct(prod);
+        }
+      }
+
+      let msg = `*طلب جديد من متجر ${state.settings.storeName}*\n`;
+      msg += `رقم الطلب: ${orderId}\n`;
+      msg += `الاسم: ${customerName}\n`;
+      msg += `رقم الهاتف: ${customerPhone}\n`;
+      msg += `العنوان: ${fullAddress}\n`;
+      msg += `موعد التوصيل: ${deliveryWindowText}\n`;
+      if (notes) msg += `ملاحظات: ${notes}\n`;
+      msg += `\n*المنتجات المطلوبة:*\n`;
+      validCart.forEach((item, idx) => {
+        msg += `${idx + 1}. ${item.name} (×${item.qty}) — ${Number(item.price) * item.qty} جنيه\n`;
+      });
+      msg += `\n*الإجمالي الكلي: ${totalAmount} جنيه*`;
+
+      state.cart = [];
+      saveCartLocally();
+      updateHeaderCartBadge();
+      updateWashBookingSummary();
+      renderAll();
+      closeCartDrawer();
+      document.getElementById('checkout-form').reset();
+
+      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
+      window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    };
+
+    function renderMyOrders() {
+      const listEl = document.getElementById('my-orders-list');
+      if (!listEl) return;
+      if (state.orders.length === 0) {
+        listEl.innerHTML = `<div class="text-center py-6 text-xs font-bold text-[#0C0F12]/70">لا توجد طلبات مسجلة حالياً.</div>`;
+        return;
+      }
+      listEl.innerHTML = state.orders.map((ord) => `
+        <div class="thick-box p-3.5 bg-[#FFFFFF] space-y-1.5 text-xs">
+          <div class="flex items-center justify-between font-black">
+            <span>طلب #${ord.id}</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#C0964F] border border-[#0C0F12]">${ord.status}</span>
+          </div>
+          <div class="font-bold text-[#0C0F12]/80">الاسم: ${ord.customerName} • الإجمالي: <span class="text-[#0C0F12] font-black">${ord.total} جنيه</span></div>
+        </div>
+      `).join('');
+    }
+
+    window.switchAdminTab = function (tab) {
+      ['products', 'categories', 'orders', 'settings'].forEach((t) => {
+        document.getElementById(`admin-panel-${t}`).classList.toggle('hidden', t !== tab);
+        document.getElementById(`admin-tab-${t}`).classList.toggle('active', t === tab);
+      });
+      renderAdminAll();
+    };
+
+    function renderAdminAll() {
+      const catSel = document.getElementById('prod-category');
+      const selectableCats = state.categories.filter((c) => c !== 'جميع المنتجات');
+      catSel.innerHTML = selectableCats.map((c) => `<option value="${c}">${c}</option>`).join('');
+
+      document.getElementById('admin-prod-count').textContent = state.products.length;
+      const hasDemos = state.products.some((p) => p.isDemo);
+      document.getElementById('remove-demos-btn').classList.toggle('hidden', !hasDemos);
+
+      const adminProdList = document.getElementById('admin-products-list');
+      adminProdList.innerHTML = state.products.map((p) => `
+        <div class="thick-box p-3.5 bg-[#F6F4EF] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            ${
+              p.image
+                ? `<img src="${p.image}" alt="${p.name}" class="w-14 h-14 object-contain rounded-xl bg-white border border-[#E6E0D5] p-1 shrink-0" />`
+                : `<div class="w-14 h-14 rounded-xl bg-white border border-[#E6E0D5] flex items-center justify-center text-[10px] font-black text-center shrink-0">بدون صورة</div>`
+            }
+            <div>
+              <div class="text-sm font-black text-[#0C0F12]">${p.name}</div>
+              <div class="text-xs font-bold text-[#0C0F12]/75">
+                ${p.category} • <span class="text-[#0C0F12] font-black">${p.price} جنيه</span> • المخزون: ${p.stock}
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="editProductInAdmin('${p.id}')" class="btn-yellow px-3 py-1.5 text-xs">تعديل</button>
+            <button type="button" onclick="deleteProductInAdmin('${p.id}')" class="btn-red px-3 py-1.5 text-xs">حذف</button>
+          </div>
+        </div>
+      `).join('');
+
+      const adminCatList = document.getElementById('admin-categories-list');
+      adminCatList.innerHTML = selectableCats.map((c) => `
+        <div class="thick-box p-3 bg-[#F6F4EF] flex items-center justify-between">
+          <span class="text-xs font-black">${c}</span>
+          <button type="button" onclick="deleteCategoryFromAdmin('${c.replace(/'/g, "\\'")}')" class="text-xs font-black text-[#0C0F12]">حذف</button>
+        </div>
+      `).join('');
+
+      document.getElementById('cfg-whatsapp').value = state.settings.whatsapp;
+      document.getElementById('cfg-store-name').value = state.settings.storeName;
+      document.getElementById('cfg-ig').value = state.settings.instagram || '';
+      document.getElementById('cfg-tt').value = state.settings.tiktok || '';
+      document.getElementById('cfg-pin').value = state.settings.adminPin;
+
+      renderAdminOrders();
+    }
+
+    function renderAdminOrders() {
+      document.getElementById('admin-orders-badge').textContent = state.orders.length;
+      const box = document.getElementById('admin-orders-list');
+      if (state.orders.length === 0) {
+        box.innerHTML = `<div class="text-center py-6 text-xs font-bold text-[#0C0F12]/70">لا توجد طلبات واردة حتى الآن.</div>`;
+        return;
+      }
+      box.innerHTML = state.orders.map((ord) => `
+        <div class="thick-box p-4 bg-[#F6F4EF] space-y-2 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#0C0F12]/15 pb-2">
+            <div>
+              <span class="font-black text-sm">#${ord.id}</span> — <span class="font-extrabold">${ord.customerName}</span> (${ord.customerPhone})
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-black text-[#0C0F12] text-sm">${ord.total} جنيه</span>
+              <select onchange="updateOrderStatusInAdmin('${ord.id}', this.value)" class="input-retro py-1 px-2 text-xs w-auto">
+                <option value="قيد المراجعة" ${ord.status === 'قيد المراجعة' ? 'selected' : ''}>قيد المراجعة</option>
+                <option value="جاري التجهيز" ${ord.status === 'جاري التجهيز' ? 'selected' : ''}>جاري التجهيز</option>
+                <option value="تم الشحن" ${ord.status === 'تم الشحن' ? 'selected' : ''}>تم الشحن</option>
+                <option value="مكتمل" ${ord.status === 'مكتمل' ? 'selected' : ''}>مكتمل</option>
+              </select>
+            </div>
+          </div>
+          <div class="font-bold text-[#0C0F12]/80">العنوان: ${ord.deliveryAddress}</div>
+          ${ord.notes ? `<div class="font-bold text-[#0C0F12]">ملاحظات / موعد التوصيل: ${ord.notes}</div>` : ''}
+          <div class="space-y-0.5">
+            ${(ord.items || []).map((it) => `<div>• ${it.name} × ${it.qty} (${Number(it.price) * it.qty} جنيه)</div>`).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    window.updateOrderStatusInAdmin = async function (orderId, status) {
+      const ord = state.orders.find((o) => o.id === orderId);
+      if (!ord) return;
+      ord.status = status;
+      await persistOrder(ord);
+      renderMyOrders();
+      showToast('تم تحديث حالة الطلب');
+    };
+
+    window.handleProductImageUpload = function (e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function () {
+        state.uploadedImageBase64 = reader.result;
+        document.getElementById('prod-image-url').value = '';
+        document.getElementById('prod-image-preview').src = state.uploadedImageBase64;
+        document.getElementById('prod-image-preview-wrap').classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+    };
+
+    window.previewProductImageUrl = function () {
+      const url = document.getElementById('prod-image-url').value.trim();
+      if (url) {
+        state.uploadedImageBase64 = '';
+        document.getElementById('prod-image-preview').src = url;
+        document.getElementById('prod-image-preview-wrap').classList.remove('hidden');
+      } else {
+        document.getElementById('prod-image-preview-wrap').classList.add('hidden');
+      }
+    };
+
+    window.clearProductImage = function () {
+      state.uploadedImageBase64 = '';
+      document.getElementById('prod-image-file').value = '';
+      document.getElementById('prod-image-url').value = '';
+      document.getElementById('prod-image-preview').src = '';
+      document.getElementById('prod-image-preview-wrap').classList.add('hidden');
+    };
+
+    window.saveProductFromAdmin = async function (e) {
+      e.preventDefault();
+      const editId = document.getElementById('prod-edit-id').value;
+      const name = document.getElementById('prod-name').value.trim();
+      const category = document.getElementById('prod-category').value;
+      const price = Number(document.getElementById('prod-price').value);
+      const oldPriceRaw = document.getElementById('prod-old-price').value;
+      const oldPrice = oldPriceRaw ? Number(oldPriceRaw) : null;
+      const stock = Number(document.getElementById('prod-stock').value);
+      const badge = document.getElementById('prod-badge').value;
+      const description = document.getElementById('prod-desc').value.trim();
+      const featured = document.getElementById('prod-featured').checked;
+
+      let finalImage = state.uploadedImageBase64 || document.getElementById('prod-image-url').value.trim();
+      if (!finalImage && editId) {
+        const existing = state.products.find((p) => p.id === editId);
+        if (existing) finalImage = existing.image || '';
+      }
+
+      const productObj = {
+        id: editId || 'prod-' + Date.now(),
+        name,
+        category,
+        price,
+        oldPrice,
+        stock,
+        badge,
+        description,
+        featured,
+        isDemo: false,
+        image: finalImage
+      };
+
+      if (editId) {
+        const idx = state.products.findIndex((p) => p.id === editId);
+        if (idx !== -1) state.products[idx] = productObj;
+      } else {
+        state.products.unshift(productObj);
+      }
+
+      await persistProduct(productObj);
+      resetProductForm();
+      renderAll();
+      showToast(editId ? 'تم تحديث بيانات المنتج بنجاح' : 'تمت إضافة المنتج ونشره في المتجر');
+    };
+
+    window.editProductInAdmin = function (id) {
+      const p = state.products.find((item) => item.id === id);
+      if (!p) return;
+      document.getElementById('product-form-title').textContent = 'تعديل بيانات المنتج';
+      document.getElementById('cancel-edit-product-btn').classList.remove('hidden');
+      document.getElementById('prod-edit-id').value = p.id;
+      document.getElementById('prod-name').value = p.name;
+      document.getElementById('prod-category').value = p.category;
+      document.getElementById('prod-price').value = p.price;
+      document.getElementById('prod-old-price').value = p.oldPrice || '';
+      document.getElementById('prod-stock').value = p.stock;
+      document.getElementById('prod-badge').value = p.badge || '';
+      document.getElementById('prod-desc').value = p.description || '';
+      document.getElementById('prod-featured').checked = Boolean(p.featured);
+
+      if (p.image) {
+        document.getElementById('prod-image-preview').src = p.image;
+        document.getElementById('prod-image-preview-wrap').classList.remove('hidden');
+        document.getElementById('prod-image-url').value = p.image.startsWith('data:') ? '' : p.image;
+      } else {
+        clearProductImage();
+      }
+      document.getElementById('admin-product-form').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.resetProductForm = function () {
+      document.getElementById('product-form-title').textContent = '+ إضافة منتج جديد للمتجر';
+      document.getElementById('cancel-edit-product-btn').classList.add('hidden');
+      document.getElementById('admin-product-form').reset();
+      document.getElementById('prod-edit-id').value = '';
+      clearProductImage();
+    };
+
+    window.deleteProductInAdmin = async function (id) {
+      state.products = state.products.filter((p) => p.id !== id);
+      await removeProductFromDb(id);
+      renderAll();
+      showToast('تم حذف المنتج');
+    };
+
+    window.removeAllDemoPlaceholders = async function () {
+      const demos = state.products.filter((p) => p.isDemo);
+      state.products = state.products.filter((p) => !p.isDemo);
+      for (const d of demos) {
+        await removeProductFromDb(d.id);
+      }
+      renderAll();
+      showToast('تم حذف كل النماذج التجريبية');
+    };
+
+    window.addCategoryFromAdmin = async function (e) {
+      e.preventDefault();
+      const name = document.getElementById('new-category-name').value.trim();
+      if (!name || state.categories.includes(name)) return;
+      state.categories.push(name);
+      document.getElementById('new-category-name').value = '';
+      await persistMeta();
+      renderAll();
+      showToast('تمت إضافة القسم الجديد');
+    };
+
+    window.deleteCategoryFromAdmin = async function (catName) {
+      state.categories = state.categories.filter((c) => c !== catName);
+      await persistMeta();
+      renderAll();
+      showToast('تم حذف القسم');
+    };
+
+    window.saveStoreSettings = async function (e) {
+      e.preventDefault();
+      state.settings.whatsapp = document.getElementById('cfg-whatsapp').value.trim();
+      state.settings.storeName = document.getElementById('cfg-store-name').value.trim();
+      state.settings.instagram = document.getElementById('cfg-ig').value.trim();
+      state.settings.tiktok = document.getElementById('cfg-tt').value.trim();
+      state.settings.adminPin = document.getElementById('cfg-pin').value.trim() || '1107';
+
+      await persistMeta();
+      applySettingsToUI();
+      showToast('تم حفظ إعدادات المتجر بنجاح');
+    };
+
+    function applySettingsToUI() {
+      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
+      const igUrl = (state.settings.instagram || '').trim();
+      const ttUrl = (state.settings.tiktok || '').trim();
+      const waEl = document.getElementById('footer-wa-link');
+      const igEl = document.getElementById('footer-ig-link');
+      const ttEl = document.getElementById('footer-tt-link');
+      if (waEl) waEl.href = `https://wa.me/${cleanWa}`;
+      if (igEl) igEl.href = igUrl.startsWith('http') ? igUrl : `https://${igUrl}`;
+      if (ttEl) ttEl.href = ttUrl.startsWith('http') ? ttUrl : `https://${ttUrl}`;
+    }
+
+    function renderAll() {
+      applyTranslations();
+      applySettingsToUI();
+      renderCategoryButtons();
+      renderProductGrid();
+      updateHeaderCartBadge();
+      if (!document.getElementById('view-admin').classList.contains('hidden')) {
+        renderAdminAll();
+      }
+    }
+
+    renderAll();
+    renderWashSection();
+    initDatabase();
+  </script>
+</body>
+</html>
