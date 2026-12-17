@@ -309,7 +309,7 @@
     <p class="max-w-6xl mx-auto text-center text-[11px] sm:text-xs font-black leading-relaxed">
       <span class="text-[#C0964F]">معاينة تجريبية</span> — ده نموذج موقع عامله
       <span class="text-[#C0964F]">مازن إيهاب</span> لمغسلة ماجستيك، مش الموقع الرسمي للمغسلة.
-      الصور والأسعار والبيانات نماذج مبدئية، ورقم الواتساب رقم تجريبي.
+      الصور والأسعار والبيانات نماذج مبدئية، ورقم واتساب بيتضاف في النسخة النهائية برقم المغسلة نفسها.
     </p>
   </div>
 
@@ -382,7 +382,7 @@
         <p class="hero-sub" data-i18n="gatewaySubtext">احجز ميعادك في مغسلة ماجستيك جوه مول السرايا في الشيخ زايد، أو اطلب منتجات العناية توصلك لحد البيت خلال 24 ساعة.</p>
         <div class="flex flex-wrap items-center gap-3 mt-8">
           <button type="button" onclick="navigateTo('wash')" class="btn-yellow px-7 py-4 text-sm sm:text-base w-full sm:w-auto">احجز ميعادك دلوقتي</button>
-          <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn-ghost px-7 py-4 text-sm sm:text-base w-full sm:w-auto">كلمنا على واتساب</a>
+          <button type="button" onclick="showPreviewNotice(this, event)" class="btn-ghost px-7 py-4 text-sm sm:text-base w-full sm:w-auto cursor-pointer">كلمنا على واتساب</button>
         </div>
       </section>
 
@@ -436,11 +436,11 @@
     <div class="thick-card p-5 bg-[#FFFFFF] space-y-3">
       <h3 class="text-lg font-black text-[#0C0F12]" data-i18n="suezCoverageTitle">تواصل واتساب</h3>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-        <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn-yellow py-3 px-3 text-xs text-center">
-          واتساب المغسلة (رقم تجريبي)
-        </a>
+        <button type="button" onclick="showPreviewNotice(this, event)" class="btn-yellow py-3 px-3 text-xs text-center cursor-pointer">
+          واتساب المغسلة
+        </button>
         <div class="thick-box p-3 bg-[#F6F4EF] text-[11px] font-bold text-[#0C0F12]/80 leading-relaxed">
-          الرقم ده فاضي في المعاينة. في النسخة النهائية بيتحط رقم المغسلة الحقيقي، وكل حجز بيوصلك عليه على واتساب.
+          دي معاينة فقط. رقم واتساب بيتضاف في النسخة النهائية، وبيكون رقم المغسلة نفسها.
         </div>
       </div>
     </div>
@@ -511,7 +511,7 @@
       <div id="monthly-packages-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
     </div>
 
-    <form id="wash-reservation-form" onsubmit="submitWashReservation(event)" class="thick-card p-5 sm:p-7 bg-[#FFFFFF] space-y-5">
+    <div id="wash-reservation-form" class="thick-card p-5 sm:p-7 bg-[#FFFFFF] space-y-5">
       <div class="border-b border-[#E6E0D5] pb-3">
         <h3 class="text-lg sm:text-2xl font-black text-[#0C0F12]" data-i18n="washFormTitle">بيانات حجز موعد الغسيل عبر واتساب</h3>
         <p class="text-xs font-bold text-[#0C0F12]/75" data-i18n="washFormSub">املأ البيانات التالية لإرسال طلب الحجز عبر واتساب (وتُسلّم منتجات السلة المرفقة في نفس موعد الغسيل المختار).</p>
@@ -601,13 +601,13 @@
       </div>
 
       <p class="text-[11px] font-bold text-[#0C0F12]/60 text-center leading-relaxed">
-        في المعاينة دي الحجز بيتبعت على رقم واتساب تجريبي — في النسخة النهائية بيتبعت على رقم المغسلة.
+        دي معاينة فقط. زر تأكيد الحجز هيتفعّل برقم المغسلة نفسها في النسخة النهائية.
       </p>
 
-      <button type="submit" class="w-full btn-yellow py-4 text-sm sm:text-base" data-i18n="confirmWashBtn">
+      <button type="button" onclick="showPreviewNotice(this, event)" class="w-full btn-yellow py-4 text-sm sm:text-base" data-i18n="confirmWashBtn">
         تأكيد حجز الغسيل عبر واتساب
       </button>
-    </form>
+    </div>
   </section>
 
   <!-- VIEW 2: CAR CARE STORE VIEW -->
@@ -857,7 +857,7 @@
       <form onsubmit="saveStoreSettings(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
           <label class="block text-xs font-black mb-1">رقم واتساب استقبال الطلبات</label>
-          <input type="text" id="cfg-whatsapp" required class="input-retro" placeholder="201025296216" />
+          <input type="text" id="cfg-whatsapp" required class="input-retro" placeholder="يُضاف في النسخة النهائية" />
         </div>
         <div>
           <label class="block text-xs font-black mb-1">اسم المتجر في الهيدر</label>
@@ -900,9 +900,9 @@
       </div>
 
       <div class="flex flex-wrap items-center justify-center gap-2">
-        <a id="footer-wa-link" href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#C0964F] text-[#0C0F12] text-xs font-black">
+        <button type="button" onclick="showPreviewNotice(this, event)" id="footer-wa-link" class="px-3.5 py-2 rounded-xl bg-[#C0964F] text-[#0C0F12] text-xs font-black cursor-pointer">
           WhatsApp
-        </a>
+        </button>
         <span class="px-3.5 py-2 rounded-xl border-2 border-dashed border-[#F6F4EF]/40 text-[#F6F4EF]/60 text-xs font-black">
           فيسبوك / إنستجرام — هيتضافوا هنا
         </span>
@@ -911,7 +911,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-5 text-center border-t border-[#F6F4EF]/15 pt-3">
       <p class="text-[11px] font-bold text-[#F6F4EF]/70 leading-relaxed">
         الموقع ده معاينة من تصميم <span class="text-[#C0964F] font-black">مازن إيهاب</span> — مش الموقع الرسمي لمغسلة ماجستيك.
-        <a href="https://wa.me/201025296216" target="_blank" rel="noopener noreferrer" class="text-[#C0964F] underline">كلم مازن على واتساب</a>
+        <button type="button" onclick="showPreviewNotice(this, event)" class="text-[#C0964F] underline cursor-pointer">كلم مازن على واتساب</button>
       </p>
     </div>
   </footer>
@@ -955,7 +955,7 @@
 
       <div id="cart-items-container" class="space-y-3"></div>
 
-      <form id="checkout-form" onsubmit="confirmWhatsAppOrder(event)" class="thick-card p-4 bg-[#FFFFFF] space-y-3 hidden">
+      <div id="checkout-form" class="thick-card p-4 bg-[#FFFFFF] space-y-3 hidden">
         <h3 class="text-base font-black text-[#0C0F12] border-b border-[#0C0F12]/15 pb-2">بيانات التوصيل وإتمام الطلب</h3>
 
         <!-- Delivery Option Toggle: 24h Standard vs With Car Wash Appointment -->
@@ -1031,13 +1031,13 @@
           </div>
         </div>
 
-        <button type="submit" class="w-full btn-yellow py-3.5 text-sm">
+        <button type="button" onclick="showPreviewNotice(this, event)" class="w-full btn-yellow py-3.5 text-sm">
           تأكيد الطلب عبر واتساب
         </button>
         <button type="button" onclick="closeCartDrawer()" class="w-full py-2.5 rounded-xl border border-[#E6E0D5] bg-white text-xs font-black">
           متابعة التسوق
         </button>
-      </form>
+      </div>
     </div>
   </div>
 
@@ -1411,7 +1411,7 @@
       isAdminAuthenticated: false,
       uploadedImageBase64: '',
       settings: {
-        whatsapp: '201000000000',
+        whatsapp: '',
         storeName: 'ماجستيك للعناية بالسيارات',
         instagram: '',
         tiktok: '',
@@ -1665,75 +1665,31 @@
       }
     };
 
-    window.submitWashReservation = async function (e) {
-      e.preventDefault();
-      const customerName = document.getElementById('wash-cust-name').value.trim();
-      const customerPhone = document.getElementById('wash-cust-phone').value.trim();
-      const district = document.getElementById('wash-district').value;
-      const address = document.getElementById('wash-address').value.trim();
-      const notes = document.getElementById('wash-notes').value.trim();
-      const date = document.getElementById('wash-date').value;
-      const time = document.getElementById('wash-time').value;
-      const waterSource = document.querySelector('input[name="wash-water-source"]:checked')?.value || 'هاجي بنفسي للمغسلة';
+    window.showPreviewNotice = function (trigger, event) {
+      if (event) event.preventDefault();
+      const button = trigger instanceof HTMLFormElement
+        ? ((event && event.submitter) || trigger.querySelector('button[type="submit"]'))
+        : trigger;
+      if (!button) return false;
 
-      const selId = document.getElementById('wash-package-select').value || WASH_PACKAGES[0].id;
-      const pkg = WASH_PACKAGES.find((p) => p.id === selId) || WASH_PACKAGES[0];
-      const washPrice = getWashPackagePrice(pkg);
-
-      const validCart = state.cart
-        .map((c) => {
-          const p = state.products.find((prod) => prod.id === c.id);
-          return p ? { ...p, qty: c.qty } : null;
-        })
-        .filter(Boolean);
-      const productsTotal = validCart.reduce((sum, i) => sum + Number(i.price) * i.qty, 0);
-      const grandTotal = washPrice + productsTotal;
-
-      const orderId = 'WASH-' + Date.now().toString().slice(-6);
-      const deliveryTimingNote = validCart.length > 0
-        ? `توصيل المنتجات مع الغسيل في الموعد المختار: ${date} (${time})`
-        : `موعد الغسيل: ${date} (${time})`;
-
-      const orderRecord = {
-        id: orderId,
-        customerName,
-        customerPhone,
-        deliveryAddress: `الشيخ زايد - ${district} - ${address}`,
-        notes: notes ? `${notes} | ${deliveryTimingNote}` : deliveryTimingNote,
-        items: [
-          { id: pkg.id, name: `حجز غسيل: ${pkg.name} (${state.washCarSize === 'suv' ? 'SUV' : 'سيدان'})`, qty: 1, price: washPrice },
-          ...validCart.map((i) => ({ id: i.id, name: i.name, qty: i.qty, price: Number(i.price) }))
-        ],
-        total: grandTotal,
-        status: 'حجز غسيل قيد التأكيد',
-        createdAt: Date.now()
-      };
-
-      state.orders.unshift(orderRecord);
-      await persistOrder(orderRecord);
-
-      let msg = `*طلب حجز غسيل سيارة — ماجستيك (الشيخ زايد)*\n`;
-      msg += `رقم الحجز: ${orderId}\n`;
-      msg += `الاسم: ${customerName}\n`;
-      msg += `رقم الهاتف: ${customerPhone}\n`;
-      msg += `المنطقة: ${district}\n`;
-      msg += `العنوان بالتفصيل: ${address}\n`;
-      msg += `الباقة: ${pkg.name} (${state.washCarSize === 'suv' ? 'SUV' : 'سيدان'}) — ${washPrice} جنيه\n`;
-      msg += `طريقة الاستلام: ${waterSource}\n`;
-      msg += `الموعد: ${date} (${time})\n`;
-      if (notes) msg += `ملاحظات: ${notes}\n`;
-
-      if (validCart.length > 0) {
-        msg += `\n*منتجات مضافة من المتجر (يتم توصيلها في نفس موعد الغسيل المختار: ${date} | ${time}):*\n`;
-        validCart.forEach((item, idx) => {
-          msg += `${idx + 1}. ${item.name} (×${item.qty}) = ${Number(item.price) * item.qty} جنيه\n`;
-        });
+      const container = button.parentElement;
+      let note = container.querySelector(':scope > .preview-action-note');
+      if (!note) {
+        note = document.createElement('span');
+        note.className = 'preview-action-note hidden block mt-2 w-full text-[11px] font-bold leading-relaxed';
+        note.setAttribute('role', 'status');
+        note.setAttribute('aria-live', 'polite');
+        if (button.closest('.hero-panel') || button.closest('footer')) {
+          note.classList.add('text-[#F6F4EF]/75');
+        } else {
+          note.classList.add('text-[#0C0F12]/75');
+        }
+        if (container.classList.contains('grid')) note.classList.add('sm:col-span-2');
+        button.insertAdjacentElement('afterend', note);
       }
-      msg += `\n*الإجمالي النهائي: ${grandTotal} جنيه*`;
-
-      showToast('تم تجهيز حجز الغسيل وتحويلك إلى واتساب');
-      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
-      window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      note.textContent = 'دي معاينة فقط. هيتفعّل زر واتساب برقم المغسلة نفسها في النسخة النهائية.';
+      note.classList.remove('hidden');
+      return false;
     };
 
     window.closeAdminAuthModal = function () {
@@ -2007,83 +1963,6 @@
         .join('');
       document.getElementById('checkout-total-price').textContent = `${totalAmount} جنيه`;
     }
-
-    window.confirmWhatsAppOrder = async function (e) {
-      e.preventDefault();
-      const validCart = state.cart
-        .map((c) => {
-          const p = state.products.find((prod) => prod.id === c.id);
-          return p ? { ...p, qty: c.qty } : null;
-        })
-        .filter(Boolean);
-
-      if (validCart.length === 0) return;
-
-      const customerName = document.getElementById('chk-name').value.trim();
-      const customerPhone = document.getElementById('chk-phone').value.trim();
-      const gov = document.getElementById('chk-gov').value.trim();
-      const area = document.getElementById('chk-area').value.trim();
-      const address = document.getElementById('chk-address').value.trim();
-      const notes = document.getElementById('chk-notes').value.trim();
-      const fullAddress = `${gov} - ${area} - ${address}`;
-
-      const deliveryMode = document.querySelector('input[name="chk-delivery-mode"]:checked')?.value || '24h';
-      const washDate = document.getElementById('chk-wash-date')?.value || '';
-      const washTime = document.getElementById('chk-wash-time')?.value || '';
-      const deliveryWindowText = deliveryMode === 'with-wash'
-        ? `استثناء حجز الغسيل: التوصيل في نفس موعد الغسيل المختار (${washDate} | ${washTime})`
-        : 'التوصيل العادي خلال 24 ساعة';
-
-      const totalAmount = validCart.reduce((sum, i) => sum + Number(i.price) * i.qty, 0);
-      const orderId = 'ORD-' + Date.now().toString().slice(-6);
-
-      const orderRecord = {
-        id: orderId,
-        customerName,
-        customerPhone,
-        deliveryAddress: fullAddress,
-        notes: notes ? `${notes} | ${deliveryWindowText}` : deliveryWindowText,
-        items: validCart.map((i) => ({ id: i.id, name: i.name, qty: i.qty, price: Number(i.price) })),
-        total: totalAmount,
-        status: 'قيد المراجعة',
-        createdAt: Date.now()
-      };
-
-      state.orders.unshift(orderRecord);
-      await persistOrder(orderRecord);
-
-      for (const item of validCart) {
-        const prod = state.products.find((p) => p.id === item.id);
-        if (prod) {
-          prod.stock = Math.max(0, Number(prod.stock || 0) - item.qty);
-          await persistProduct(prod);
-        }
-      }
-
-      let msg = `*طلب جديد من متجر ${state.settings.storeName}*\n`;
-      msg += `رقم الطلب: ${orderId}\n`;
-      msg += `الاسم: ${customerName}\n`;
-      msg += `رقم الهاتف: ${customerPhone}\n`;
-      msg += `العنوان: ${fullAddress}\n`;
-      msg += `موعد التوصيل: ${deliveryWindowText}\n`;
-      if (notes) msg += `ملاحظات: ${notes}\n`;
-      msg += `\n*المنتجات المطلوبة:*\n`;
-      validCart.forEach((item, idx) => {
-        msg += `${idx + 1}. ${item.name} (×${item.qty}) — ${Number(item.price) * item.qty} جنيه\n`;
-      });
-      msg += `\n*الإجمالي الكلي: ${totalAmount} جنيه*`;
-
-      state.cart = [];
-      saveCartLocally();
-      updateHeaderCartBadge();
-      updateWashBookingSummary();
-      renderAll();
-      closeCartDrawer();
-      document.getElementById('checkout-form').reset();
-
-      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
-      window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
-    };
 
     function renderMyOrders() {
       const listEl = document.getElementById('my-orders-list');
@@ -2361,13 +2240,10 @@
     };
 
     function applySettingsToUI() {
-      const cleanWa = state.settings.whatsapp.replace(/[^0-9]/g, '');
       const igUrl = (state.settings.instagram || '').trim();
       const ttUrl = (state.settings.tiktok || '').trim();
-      const waEl = document.getElementById('footer-wa-link');
       const igEl = document.getElementById('footer-ig-link');
       const ttEl = document.getElementById('footer-tt-link');
-      if (waEl) waEl.href = `https://wa.me/${cleanWa}`;
       if (igEl) igEl.href = igUrl.startsWith('http') ? igUrl : `https://${igUrl}`;
       if (ttEl) ttEl.href = ttUrl.startsWith('http') ? ttUrl : `https://${ttUrl}`;
     }
